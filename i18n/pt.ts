@@ -10,11 +10,11 @@ export const pt: TranslatorProps = {
     socials: 'Redes Sociais',
   },
   hero: {
-    eyebrow: 'Software, Sites & Soluções em TI — Lexon Digital',
+    eyebrow: 'Engenharia de Software, Sistemas & Criação de Sites — Lexon Digital',
     title1: 'Marcas que vendem mais começam com',
     title2: 'decisões que convertem',
     description:
-      'Engenharia de software sob medida, criação de sites de alta conversão, soluções em TI e suporte de informática para empresas que buscam liderança no mercado.',
+      'Engenharia de software sob medida, criação e implantação de sistemas empresariais e criação de sites de alta conversão para empresas em Belo Horizonte, Diamantina e Minas Gerais.',
     ctaEyebrow: 'Próximo passo',
     ctaLabel: 'Solicitar orçamento',
     ctaSecondaryLabel: 'Ver projetos',
@@ -25,9 +25,9 @@ export const pt: TranslatorProps = {
   },
   about: {
     title:
-      'Desenvolvemos software sob medida, criamos sites profissionais e fornecemos suporte de TI para empresas que buscam liderança e escala.',
+      'Engenharia de software sob medida, implantação de sistemas e criação de sites profissionais para empresas que buscam liderança e escala.',
     description:
-      'A Lexon Digital é uma empresa de tecnologia que une engenharia de software de alta performance, criação de sites de alta conversão, gestão de TI e suporte de informática. Com atendimento de referência em Belo Horizonte, Diamantina e todo o Brasil, aceleramos os resultados da sua operação.',
+      'A Lexon Digital é uma empresa de engenharia de software que desenvolve e implanta sistemas web personalizados (ERP, CRM, SaaS), integrações de APIs e sites rápidos otimizados para o Google. Com atuação estratégica em Belo Horizonte, Diamantina e todo o estado de Minas Gerais, também oferecemos suporte de TI e posicionamento digital como apoio completo à sua operação.',
     ctaText: 'Conheça nosso processo',
     availableText: 'Estrutura de Agência',
   },
@@ -35,30 +35,30 @@ export const pt: TranslatorProps = {
     label: 'Serviços & Soluções',
     title: 'O que construímos para sua empresa.',
     description:
-      'Soluções completas em software, criação de sites, TI, suporte e informática desenvolvidas para otimizar processos e impulsionar vendas.',
+      'Soluções completas em engenharia de software, criação de sistemas, desenvolvimento de sites e tecnologia focadas em eficiência operacional e vendas.',
     items: [
       {
-        title: 'Desenvolvimento de Software & Sites',
+        title: 'Engenharia de Software & Criação de Sistemas',
         description:
-          'Criação de sites institucionais, landing pages de alta conversão e desenvolvimento de softwares e sistemas web sob medida com foco em performance e SEO.',
-        details: ['Software sob medida & Sistemas Web', 'Criação de Sites e Landing Pages', 'Otimização avançada para SEO Google', 'Atendimento BH, Diamantina e Brasil'],
+          'Desenvolvimento de software sob medida, sistemas web corporativos, ERP, CRM e plataformas escaláveis projetadas para os fluxos exclusivos da sua empresa.',
+        details: ['Sistemas Web & Software Sob Medida', 'Implantação de Sistemas e APIs', 'Arquitetura Escalável e Segura', 'Atendimento em BH, Diamantina e MG'],
         link: '/servicos/desenvolvimento',
         isExternal: false
       },
       {
-        title: 'E-commerce',
+        title: 'Criação de Sites & E-commerce de Alta Conversão',
         description:
-          'Lojas virtuais completas e escaláveis com checkout de alta conversão, gestão de catálogo e integração com meios de pagamento e logística.',
-        details: ['Lojas virtuais sob medida', 'Checkout rápido de alta conversão', 'Integração com pagamentos e frete', 'Gestão de produtos e estoque'],
-        link: '/servicos/desenvolvimento#ecommerce',
+          'Websites institucionais de alta velocidade, lojas virtuais e landing pages projetadas para converter visitantes em clientes e ranquear no Google.',
+        details: ['Criação de Sites Profissionais', 'Otimização Avançada para SEO Google', 'E-commerces & Lojas Virtuais', 'Landing Pages de Alta Conversão'],
+        link: '/servicos/desenvolvimento#sites',
         isExternal: false
       },
       {
-        title: 'Marketing & Imagem',
+        title: 'Sistema Fiscal de Emissão de Notas',
         description:
-          'Soluções completas de design e audiovisual: criação de logos, branding, edição e gravação de vídeos, artes para Instagram e comunicação visual (placas, fachadas, camisas).',
-        details: ['Branding & Logotipos', 'Redes Sociais & Artes', 'Edição & Gravação de Vídeos', 'Placas, Fachadas & Camisas'],
-        link: '/servicos/marketing-imagem',
+          'Emissor de notas fiscais prático e seguro, integrado com as secretarias da fazenda para agilizar o faturamento do seu negócio.',
+        details: ['Emissão simplificada', 'Armazenamento seguro em nuvem', 'Integração contábil'],
+        link: '/servicos/sistema-fiscal',
         isExternal: false
       },
       {
@@ -70,14 +70,6 @@ export const pt: TranslatorProps = {
         isExternal: true
       },
       {
-        title: 'Sistema Fiscal de Emissão de Notas',
-        description:
-          'Emissor de notas fiscais prático e seguro, integrado com as secretarias da fazenda para agilizar o faturamento do seu negócio.',
-        details: ['Emissão simplificada', 'Armazenamento seguro em nuvem', 'Integração contábil'],
-        link: '/servicos/sistema-fiscal',
-        isExternal: false
-      },
-      {
         title: 'Automações & Chatbots Inteligentes',
         description:
           'Atendimento automatizado 24h via WhatsApp e site. Responda clientes, qualifique leads e venda no piloto automático.',
@@ -86,11 +78,19 @@ export const pt: TranslatorProps = {
         isExternal: false
       },
       {
-        title: 'Suporte de TI & Informática',
+        title: 'Suporte de TI & Sustentação de Sistemas',
         description:
-          'Acompanhamento técnico especializado, consultoria em informática, manutenção preventiva e suporte contínuo para sistemas e infraestrutura empresarial.',
-        details: ['Suporte de TI e manutenção de sistemas', 'Informática corporativa para empresas', 'Atendimento em BH, Diamantina e todo o Brasil'],
+          'Acompanhamento técnico especializado, sustentação contínua de software, consultoria em informática e manutenção para infraestruturas empresariais.',
+        details: ['Sustentação de Sistemas & Servidores', 'Suporte de TI Corporativo', 'Atendimento em Diamantina, BH e Brasil'],
         link: '/servicos/suporte-ti',
+        isExternal: false
+      },
+      {
+        title: 'Marketing & Posicionamento Digital',
+        description:
+          'Soluções completas de design estratégico, identidade visual, branding e produção de conteúdo visual para fortalecer marcas e impulsionar vendas.',
+        details: ['Branding & Identidade Visual', 'Design Estratégico & Redes', 'Comunicação Visual Integrada'],
+        link: '/servicos/marketing-imagem',
         isExternal: false
       },
     ],
@@ -245,24 +245,24 @@ export const pt: TranslatorProps = {
     title: 'Perguntas frequentes.',
     questions: [
       {
-        q: 'Qual retorno posso esperar ao investir em soluções com a Lexon Digital?',
-        a: 'Clientes reportam aumento expressivo nas conversões e na percepção de valor da marca após a implementação. Nossos projetos unem engenharia de software e design estratégico para gerar maior ROI e eficiência operacional.',
+        q: 'Como funciona o desenvolvimento de software sob medida e implantação de sistemas?',
+        a: 'Desenvolvemos sistemas empresariais personalizados (ERP, CRM, SaaS, plataformas de gestão e integrações de APIs) e realizamos toda a implantação: diagnóstico da sua rotina, migração de dados de planilhas/legados, parametrização e treinamento completo da equipe.',
       },
       {
-        q: 'Por que investir em software sob medida e sites profissionais em vez de usar templates genéricos?',
-        a: 'Templates e IA genérica entregam resultados lentos e engessados. Um projeto sob medida posiciona sua empresa como referência, garante SEO com carregamento em milissegundos e atende com precisão às necessidades exclusivas da sua operação.',
+        q: 'Por que investir em software sob medida e criação de sites profissionais?',
+        a: 'Sistemas e sites sob medida não possuem restrições de ferramentas prontas e são desenvolvidos exatamente para a sua regra de negócio. Além de evitar mensalidades por usuário, garantem carregamento instantâneo, alto posicionamento no Google (SEO) e taxas superiores de conversão.',
       },
       {
-        q: 'A Lexon Digital atende empresas em Belo Horizonte e Diamantina?',
-        a: 'Sim! Atendemos com destaque regional em Belo Horizonte (BH), Diamantina e em todo o estado de Minas Gerais com desenvolvimento de software, criação de sites, suporte de TI e informática corporativa, além de projetos em todo o Brasil.',
+        q: 'A Lexon Digital atende empresas em Belo Horizonte e Diamantina - MG?',
+        a: 'Sim! Atuamos com presença estratégica em Belo Horizonte (BH), Diamantina e em todo o estado de Minas Gerais no desenvolvimento de software, criação de sites e implantação de sistemas, além de atendimento a clientes em todo o Brasil.',
       },
       {
-        q: 'A Lexon Digital desenvolve software e oferece suporte em TI ou apenas criação de sites?',
-        a: 'Oferecemos soluções completas ponta a ponta: da criação de sites institucionais e landing pages até desenvolvimento de software sob medida, sistemas ERP/CRM, suporte de TI contínuo e gestão de informática.',
+        q: 'A Lexon Digital desenvolve software e também faz sites e suporte de TI?',
+        a: 'Sim. Nosso core business é a Engenharia de Software, Implantação de Sistemas e Criação de Sites de Alta Performance. Como suporte complementar à sua operação, fornecemos sustentação contínua de TI, infraestrutura em nuvem e soluções de posicionamento visual.',
       },
       {
-        q: 'Qual é o prazo médio de entrega de um projeto?',
-        a: 'Projetos costumam durar entre 2 e 8 semanas, divididos em fases estruturadas: Discovery (imersão no negócio), Demo (direção visual e arquitetura), Build (engenharia de software e SEO) e Validação com suporte contínuo.',
+        q: 'Qual é o prazo médio de entrega de um projeto com a Lexon Digital?',
+        a: 'Projetos costumam durar entre 2 e 8 semanas, divididos em fases estruturadas: Discovery (imersão no negócio), Arquitetura e Protótipo funcional, Build (engenharia de software e SEO) e Homologação com suporte contínuo.',
       },
     ],
     ctaText: 'Dúvidas resolvidas? Vamos conversar',
@@ -290,14 +290,14 @@ export const pt: TranslatorProps = {
     ],
   },
   footer: {
-    topLine1: 'Projetos estratégicos para marcas que querem vender mais',
+    topLine1: 'Engenharia de software, sistemas e sites de alta performance',
     topLine2: 'Disponível em Belo Horizonte, Diamantina e todo o Brasil',
     kicker: 'Último passo',
     title1: 'SEU RESULTADO',
     title2: 'COMEÇA NA PRÓXIMA',
     title3: 'CONVERSA',
     copy:
-      'Enquanto você pensa, seu concorrente já está investindo em tecnologia e presença digital. Engenharia de software e design estratégico são a diferença entre crescer ou ficar para trás.',
+      'Enquanto você pensa, seu concorrente já está investindo em tecnologia e presença digital. Engenharia de software e sites otimizados são a diferença entre crescer ou ficar para trás.',
     orbOrbit: 'SOLICITE UM ORÇAMENTO • SOLICITE UM ORÇAMENTO •',
     orbEyebrow: 'Começar um projeto',
     orbLabel: 'Fale conosco',

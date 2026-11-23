@@ -1,28 +1,26 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Desenvolvimento de Software, Criação de Sites & Sistemas • Lexon Digital',
+  title: 'Engenharia de Software, Implantação de Sistemas & Criação de Sites • Lexon Digital',
   description:
-    'Desenvolvimento de software sob medida, criação de sites profissionais, landing pages de alta conversão e sistemas ERP/CRM em Next.js para empresas em Belo Horizonte, Diamantina e todo o Brasil.',
+    'Desenvolvimento de software sob medida, criação e implantação de sistemas (ERP, CRM, APIs) e criação de sites profissionais em Belo Horizonte, Diamantina e Minas Gerais.',
   keywords: [
-    'software',
-    'desenvolvimento de software',
+    'engenharia de software',
+    'desenvolvimento de software sob medida',
+    'implantação de sistemas',
+    'implantacao de sistemas bh',
+    'criação de sistemas',
     'fábrica de software',
-    'sites',
+    'software house',
     'criação de sites',
-    'desenvolvimento de sites',
     'criação de sites profissionais',
-    'criação de landing page',
-    'sistemas sob medida',
-    'software belo horizonte',
     'desenvolvimento de software belo horizonte',
+    'implantação de sistemas belo horizonte',
     'criação de sites belo horizonte',
-    'criacao de sites bh',
     'software diamantina',
-    'desenvolvimento de software diamantina',
-    'criação de sites diamantina',
+    'sistema em diamantina',
+    'criar site em diamantina',
     'desenvolvedor next.js',
-    'sites de alta conversão',
     'erp sob medida',
     'crm personalizado',
   ],
@@ -30,9 +28,9 @@ export const metadata: Metadata = {
     canonical: '/servicos/desenvolvimento',
   },
   openGraph: {
-    title: 'Desenvolvimento de Software & Criação de Sites • Lexon Digital',
+    title: 'Engenharia de Software, Implantação de Sistemas & Sites • Lexon Digital',
     description:
-      'Engenharia de software sob medida e criação de sites profissionais que reduzem custos operacionais, multiplicam faturamento e posicionam sua marca como referência.',
+      'Engenharia de software personalizada, implantação ágil de sistemas e criação de sites de alta conversão para empresas em Belo Horizonte, Diamantina e Minas Gerais.',
     url: '/servicos/desenvolvimento',
   },
 }

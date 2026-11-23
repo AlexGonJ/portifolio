@@ -272,8 +272,8 @@ export default function LocalizaMultas() {
               <div className={styles.splitMedia}>
                 <div className={styles.imageFrame}>
                   <Image
-                    src="/projects/mockup.webp"
-                    alt="Mockup Localiza Multas Detalhes"
+                    src="/projects/localiza-erp-mockup.webp"
+                    alt="Mockup Localiza ERP — Painel de Controle e Gestão Integrada"
                     width={1400}
                     height={900}
                   />

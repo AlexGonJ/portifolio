@@ -1361,7 +1361,7 @@ const DEFAULTS = {
   mobileDarkSrc: "/sculpture-mobile-dark.webp",
   imageAlt: "Escultura abstrata interativa de filamentos metálicos e partículas líquidas — Lexon Digital",
   imageBackground: "#EAE9E7",
-  brand: "Code by Alex",
+  brand: "LEXON",
   navLinks: [
     { label: "Sobre", href: "/sobre" },
     { label: "Serviços", href: "#servicos" },
@@ -1553,12 +1553,12 @@ const CSS = `
 .sh-h1{font-family:var(--sh-head);font-weight:550;font-size:clamp(32px,3.8vw,52px);line-height:1.08;letter-spacing:-.035em;margin:0 0 18px;text-wrap:balance}
 .sh-h1 .sh-line{display:block}
 .sh-accent{font-family:var(--sh-accent, Georgia, serif);font-style:italic;font-weight:400;letter-spacing:-.015em;color:var(--sh-acc);font-size:1.06em}
-.sh-body{font-size:clamp(12.5px,0.85vw,13.5px);line-height:1.55;letter-spacing:-.01em;margin:0 0 24px;opacity:.82;max-width:275px;text-wrap:pretty}
+.sh-body{font-size:clamp(13.5px,0.9vw,15px);line-height:1.6;letter-spacing:-.01em;margin:0 0 24px;opacity:.88;max-width:340px;text-wrap:pretty}
 .sh-ctas{display:flex;flex-wrap:wrap;align-items:center;gap:16px}
-.sh-btn{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 22px;border-radius:999px;background:#141414;color:#FFFFFF;border:none;text-decoration:none;font-size:13px;font-weight:500;letter-spacing:-.01em;box-shadow:0 4px 14px rgba(0,0,0,0.14);transition:transform .3s cubic-bezier(.16,1,.3,1),box-shadow .3s ease,background .3s ease}
+.sh-btn{display:inline-flex;align-items:center;gap:9px;height:48px;padding:0 28px;border-radius:999px;background:#141414;color:#FFFFFF;border:none;text-decoration:none;font-size:15.5px;font-weight:600;letter-spacing:-.01em;box-shadow:0 4px 14px rgba(0,0,0,0.14);transition:transform .3s cubic-bezier(.16,1,.3,1),box-shadow .3s ease,background .3s ease}
 .sh-btn:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(0,0,0,0.24);background:#000000}
-.sh-btn .sh-plus{font-size:16px;font-weight:400;margin-left:4px;line-height:1}
-.sh-txt{display:inline-flex;align-items:center;gap:8px;color:inherit;text-decoration:none;font-size:13px;font-weight:500;letter-spacing:-.01em;padding:5px 0;opacity:.85;transition:opacity .25s,transform .25s}
+.sh-btn .sh-plus{font-size:18px;font-weight:400;margin-left:4px;line-height:1}
+.sh-txt{display:inline-flex;align-items:center;gap:9px;color:inherit;text-decoration:none;font-size:15.5px;font-weight:600;letter-spacing:-.01em;padding:6px 0;opacity:.88;transition:opacity .25s,transform .25s}
 .sh-txt:hover{opacity:1;transform:translateX(2px)}
 .sh-txt svg{transition:transform .3s cubic-bezier(.16,1,.3,1)}
 .sh-txt:hover svg{transform:translateX(3px)}
@@ -1583,7 +1583,7 @@ const CSS = `
   .sh-body{font-size:13.5px;margin-bottom:20px;line-height:1.55;max-width:100%}
   .sh-eyebrow{font-size:10.5px;margin-bottom:10px}
   .sh-ctas{gap:12px}
-  .sh-btn{height:44px;padding:0 20px;font-size:13.5px}
+  .sh-btn{height:48px;padding:0 24px;font-size:15px}.sh-txt{font-size:15px}
   .sh-content{padding-bottom:28px}
   .sh-credit{right:auto;left:50%;transform:translateX(-50%)}
 }

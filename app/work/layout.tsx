@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Portfólio de Projetos & Resultados • Lexon Digital',
     description:
-      'Projetos desenvolvidos com estética premium, Next.js, alta conversão e foco no crescimento do cliente.',
+      'Projetos desenvolvidos com estética premium, arquitetura moderna, alta conversão e foco no crescimento do cliente.',
     url: '/work',
   },
 }

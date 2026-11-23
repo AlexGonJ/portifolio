@@ -7,9 +7,9 @@ export default function StructuredData() {
     '@id': `${SITE_URL}/#organization`,
     name: SEO_CONFIG.name,
     alternateName: [
-      'Lexon Digital — Software, Sites & TI',
-      'Lexon Digital Tecnologia',
-      'Lexon Digital Suporte e Informática',
+      'Lexon Digital — Engenharia de Software, Implantação de Sistemas & Sites',
+      'Lexon Digital Software House',
+      'Lexon Digital Diamantina e BH',
     ],
     url: SITE_URL,
     logo: `${SITE_URL}/lexon.jpeg`,
@@ -25,9 +25,11 @@ export default function StructuredData() {
     ],
     address: {
       '@type': 'PostalAddress',
+      addressLocality: 'Diamantina',
       addressRegion: 'MG',
+      postalCode: '39100-000',
       addressCountry: 'BR',
-      description: 'Atendimento corporativo e projetos em Diamantina, Belo Horizonte e todo o Brasil',
+      description: 'Atendimento corporativo e projetos em Diamantina, Belo Horizonte e todo o estado de Minas Gerais',
     },
     areaServed: [
       {
@@ -54,41 +56,33 @@ export default function StructuredData() {
         '@type': 'Country',
         name: 'Brasil',
       },
-      {
-        '@type': 'AdministrativeArea',
-        name: 'Worldwide',
-      },
     ],
     knowsAbout: [
-      'Desenvolvimento de Software',
+      'Engenharia de Software e Arquitetura de Sistemas',
+      'Desenvolvimento de Software Sob Medida',
+      'Criação e Implantação de Sistemas Web, ERP e CRM',
+      'Criação de Sites Profissionais e Landing Pages de Alta Performance',
+      'Desenvolvimento de Software e Sistemas em Belo Horizonte',
+      'Criação de Sites e Sistemas em Diamantina',
+      'Desenvolvimento de Software em Minas Gerais',
+      'Implantação de Sistemas e Integração de APIs',
       'Fábrica de Software e Sistemas Web',
-      'Tecnologia da Informação (TI)',
-      'Consultoria e Gestão em TI',
-      'Criação de Sites Profissionais e Portais',
-      'Landing Pages de Alta Conversão',
-      'Suporte de TI e Sustentação de Sistemas',
-      'Informática Corporativa e Manutenção',
-      'Desenvolvimento de Software em Belo Horizonte',
-      'Criação de Sites em Belo Horizonte',
-      'Suporte de TI em Belo Horizonte',
-      'Desenvolvimento de Software em Diamantina',
-      'Criação de Sites em Diamantina',
-      'Suporte de TI e Informática em Diamantina',
       'Next.js, React e TypeScript',
       'Search Engine Optimization (SEO)',
+      'Sistemas Fiscais e Emissão de Notas em Nuvem',
       'Chatbots WhatsApp e Automação de Processos',
-      'Sistemas Web, ERP e CRM sob Medida',
-      'Sistemas Fiscais e Emissão de Notas',
+      'Suporte de TI e Sustentação de Sistemas',
+      'Informática Corporativa para Empresas',
     ],
     hasOfferCatalog: {
       '@type': 'OfferCatalog',
-      name: 'Catálogo de Soluções em Tecnologia, Software, Sites e TI',
+      name: 'Catálogo de Soluções em Engenharia de Software, Sistemas e Sites',
       itemListElement: [
         {
           '@type': 'Offer',
           itemOffered: {
             '@type': 'Service',
-            name: 'Desenvolvimento de Software & Sistemas Sob Medida',
+            name: 'Engenharia de Software & Desenvolvimento de Sistemas Sob Medida',
             description:
               'Engenharia de software personalizada, sistemas ERP, CRM e plataformas corporativas desenvolvidas sob medida com alta escalabilidade e segurança.',
             url: `${SITE_URL}/servicos/desenvolvimento`,
@@ -98,30 +92,20 @@ export default function StructuredData() {
           '@type': 'Offer',
           itemOffered: {
             '@type': 'Service',
-            name: 'Criação de Sites Profissionais & Landing Pages',
+            name: 'Implantação de Sistemas, Integração de APIs & Automação',
+            description:
+              'Diagnóstico de processos, modelagem de dados, implantação ágil de sistemas, treinamento de equipe e integrações completas via API em MG.',
+            url: `${SITE_URL}/servicos/desenvolvimento#implantacao`,
+          },
+        },
+        {
+          '@type': 'Offer',
+          itemOffered: {
+            '@type': 'Service',
+            name: 'Criação de Sites Profissionais & Landing Pages de Alta Conversão',
             description:
               'Criação de websites institucionais rápidos, responsivos e otimizados para SEO e conversão de clientes em Belo Horizonte, Diamantina e todo o Brasil.',
-            url: `${SITE_URL}/servicos/desenvolvimento`,
-          },
-        },
-        {
-          '@type': 'Offer',
-          itemOffered: {
-            '@type': 'Service',
-            name: 'Suporte de TI & Gestão de Informática Empresarial',
-            description:
-              'Acompanhamento técnico contínuo, manutenção preventiva, infraestrutura e sustentação de sistemas e informática para empresas.',
-            url: `${SITE_URL}/servicos/suporte-ti`,
-          },
-        },
-        {
-          '@type': 'Offer',
-          itemOffered: {
-            '@type': 'Service',
-            name: 'Automações & Chatbots Inteligentes para WhatsApp',
-            description:
-              'Atendimento automatizado 24h via WhatsApp para qualificação de leads, agendamentos e suporte integrado a sistemas.',
-            url: `${SITE_URL}/servicos/chatbots`,
+            url: `${SITE_URL}/servicos/desenvolvimento#sites`,
           },
         },
         {
@@ -138,9 +122,29 @@ export default function StructuredData() {
           '@type': 'Offer',
           itemOffered: {
             '@type': 'Service',
+            name: 'Automações & Chatbots Inteligentes para WhatsApp',
+            description:
+              'Atendimento automatizado 24h via WhatsApp para qualificação de leads, agendamentos e suporte integrado a sistemas.',
+            url: `${SITE_URL}/servicos/chatbots`,
+          },
+        },
+        {
+          '@type': 'Offer',
+          itemOffered: {
+            '@type': 'Service',
+            name: 'Suporte de TI & Gestão de Informática Empresarial',
+            description:
+              'Acompanhamento técnico contínuo, manutenção preventiva, infraestrutura e sustentação de sistemas e informática para empresas.',
+            url: `${SITE_URL}/servicos/suporte-ti`,
+          },
+        },
+        {
+          '@type': 'Offer',
+          itemOffered: {
+            '@type': 'Service',
             name: 'Marketing & Imagem (Branding e Design Estratégico)',
             description:
-              'Identidade visual de alto padrão, posicionamento de marca, design comercial e estratégias para aumentar o valor percebido.',
+              'Identidade visual de alto padrão, posicionamento de marca, design comercial e estratégias para apoiar marcas e plataformas desenvolvidas.',
             url: `${SITE_URL}/servicos/marketing-imagem`,
           },
         },
@@ -166,10 +170,26 @@ export default function StructuredData() {
     mainEntity: [
       {
         '@type': 'Question',
-        name: 'A Lexon Digital desenvolve software e sistemas personalizados?',
+        name: 'Como funciona o desenvolvimento de software sob medida e implantação de sistemas pela Lexon Digital?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Sim. Desenvolvemos softwares completos sob medida, incluindo sistemas ERP, CRM, plataformas web, painéis de gestão e integrações de APIs, projetados especificamente para a regra de negócio da sua empresa.',
+          text: 'Desenvolvemos softwares e sistemas corporativos sob medida (ERP, CRM, plataformas web e SaaS) e realizamos a implantação completa, incluindo diagnóstico de processos, migração segura de dados, integração de APIs e treinamento da sua equipe em Belo Horizonte, Diamantina e todo o Brasil.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'A Lexon Digital atua com criação de sites e sistemas em Diamantina - MG?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Sim. Atendemos empresas, comércios e profissionais em Diamantina e no Vale do Jequitinhonha com criação de sites rápidos, desenvolvimento de software, implantação de sistemas de gestão e fiscal, além de suporte de TI e soluções de marketing digital.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'Como contratar engenharia de software, sistemas e criação de sites em Belo Horizonte e Minas Gerais?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'A Lexon Digital atende empresas em Belo Horizonte e em todo o estado de Minas Gerais com engenharia de software de ponta, desenvolvimento de sistemas sob medida, criação de sites profissionais focados em SEO e implantação ágil com metodologia sob medida.',
         },
       },
       {
@@ -182,26 +202,10 @@ export default function StructuredData() {
       },
       {
         '@type': 'Question',
-        name: 'A Lexon Digital oferece suporte de TI e manutenção de informática para empresas?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'Sim. Oferecemos suporte de TI contínuo, manutenção corretiva e preventiva de sistemas, gestão de infraestrutura digital, suporte técnico e consultoria em informática para manter a operação das empresas sempre estável e segura.',
-        },
-      },
-      {
-        '@type': 'Question',
-        name: 'A Lexon Digital atende em Belo Horizonte e Diamantina - MG?',
-        acceptedAnswer: {
-          '@type': 'Answer',
-          text: 'Sim. Atendemos com destaque regional em Belo Horizonte, Diamantina e todo o estado de Minas Gerais, prestando serviços presenciais ou remotos de desenvolvimento de software, criação de sites, suporte de TI e informática corporativa, além de clientes em todo o Brasil.',
-        },
-      },
-      {
-        '@type': 'Question',
         name: 'Qual o prazo médio de entrega de um projeto com a Lexon Digital?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'O ciclo típico dura entre 2 e 8 semanas, passando pelas etapas de Discovery (imersão no negócio), Demo (direção de arte e prototipagem), Build (engenharia de software e SEO) e Validação (testes de performance e estabilidade).',
+          text: 'O ciclo típico dura entre 2 e 8 semanas, passando pelas etapas de Discovery (imersão no negócio), Arquitetura e Protótipo, Build (engenharia de software e SEO) e Validação/Homologação.',
         },
       },
     ],

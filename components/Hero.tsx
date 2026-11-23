@@ -16,7 +16,7 @@ export default function Hero({ start = true, mobileSculptureScale }: HeroProps) 
       start={start}
       mobileSculptureScale={mobileSculptureScale}
       showNav={false}
-      brand="Code by Alex"
+      brand="LEXON"
       navLinks={[
         { label: t.nav.about, href: '/sobre' },
         { label: t.nav.services, href: '#servicos' },

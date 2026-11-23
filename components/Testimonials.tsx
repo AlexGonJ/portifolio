@@ -15,6 +15,8 @@ const DEFAULT_PORTRAITS: Record<string, string> = {
 export default function Testimonials() {
   const { t } = useLanguage()
   const sectionRef = useRef<HTMLElement>(null)
+  const labelRef = useRef<HTMLParagraphElement>(null)
+  const titleRef = useRef<HTMLHeadingElement>(null)
 
   const items: Testimonial[] = (t.testimonials?.items ?? []).map((item) => ({
     quote: item.quote,
@@ -22,6 +24,9 @@ export default function Testimonials() {
     designation: item.role,
     src: (item as { src?: string }).src || DEFAULT_PORTRAITS[item.name] || 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=75&w=160&auto=format&fit=crop',
   }))
+
+  const titleText = t.testimonials?.title ?? 'O que dizem sobre o trabalho.'
+  const titleWords = titleText.split(' ')
 
   // Scroll-triggered stagger animation
   useEffect(() => {
@@ -34,22 +39,53 @@ export default function Testimonials() {
       if (!sectionRef.current) return
 
       ctx = gsap.context(() => {
-        // Header animation
-        gsap.fromTo(
-          '[data-testimonial-header]',
-          { opacity: 0, y: 30 },
-          {
-            opacity: 1,
-            y: 0,
-            duration: 0.9,
-            ease: 'power3.out',
-            scrollTrigger: {
-              trigger: sectionRef.current,
-              start: 'top 85%',
-              once: true,
+        // Label animation
+        if (labelRef.current) {
+          gsap.fromTo(
+            labelRef.current,
+            { opacity: 0, y: 16, filter: 'blur(8px)' },
+            {
+              opacity: 1,
+              y: 0,
+              filter: 'blur(0px)',
+              duration: 0.9,
+              ease: 'power3.out',
+              scrollTrigger: {
+                trigger: sectionRef.current,
+                start: 'top 85%',
+                toggleActions: 'play none none reverse',
+              },
+            }
+          )
+        }
+
+        // Title word-by-word ghost / blur-to-focus stream
+        if (titleRef.current) {
+          const words = titleRef.current.querySelectorAll(`.${styles.titleWord}`)
+          gsap.fromTo(
+            words,
+            {
+              opacity: 0,
+              y: 28,
+              filter: 'blur(14px)',
+              scale: 0.96,
             },
-          }
-        )
+            {
+              opacity: 1,
+              y: 0,
+              filter: 'blur(0px)',
+              scale: 1,
+              duration: 1.1,
+              stagger: 0.08,
+              ease: 'power3.out',
+              scrollTrigger: {
+                trigger: titleRef.current,
+                start: 'top 85%',
+                toggleActions: 'play none none reverse',
+              },
+            }
+          )
+        }
 
         // Cards stagger
         gsap.fromTo(
@@ -96,9 +132,18 @@ export default function Testimonials() {
   return (
     <section ref={sectionRef} className={styles.testimonials}>
       <div className={styles.container}>
-        <div className={styles.header} data-testimonial-header>
-          <p className={styles.label}>{t.testimonials?.label}</p>
-          <h2 className={styles.title}>{t.testimonials?.title}</h2>
+        <div className={styles.header}>
+          <p ref={labelRef} className={styles.label}>
+            {t.testimonials?.label}
+          </p>
+          <h2 ref={titleRef} className={styles.title}>
+            {titleWords.map((word, idx) => (
+              <span key={idx} className={styles.titleWord}>
+                {word}
+                {idx < titleWords.length - 1 ? '\u00A0' : ''}
+              </span>
+            ))}
+          </h2>
         </div>
 
         <div data-testimonial-card className={styles.carouselWrapper}>

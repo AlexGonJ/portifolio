@@ -11,6 +11,7 @@ import Link from 'next/link'
 interface SideMenuProps {
   isOpen: boolean
   onClose: () => void
+  customLinks?: Array<{ label: string; href: string }>
 }
 
 // O Backbone do Backdrop escuro da tela que restou dos 60%
@@ -91,7 +92,7 @@ const IMAGES = [
   '/nav_contact.webp'
 ]
 
-export default function SideMenu({ isOpen, onClose }: SideMenuProps) {
+export default function SideMenu({ isOpen, onClose, customLinks }: SideMenuProps) {
   const pathname = usePathname()
   const { t, lang } = useLanguage()
   const [hoveredIndex] = useState(0)
@@ -108,13 +109,17 @@ export default function SideMenu({ isOpen, onClose }: SideMenuProps) {
     }
   }, [isOpen])
 
-  const navLinks = [
+  const defaultNavLinks = [
     ...(pathname !== '/' ? [{ label: 'Home', href: '/', index: -1 }] : []),
     { label: t.nav.about, href: pathname === '/' ? 'sobre' : '/sobre', index: 0 },
     { label: t.nav.projects, href: pathname === '/' ? 'projetos' : '/work', index: 1 },
 
     { label: t.nav.contact, href: pathname === '/' ? '#contato' : '/#contato', index: 2 }
   ]
+
+  const navLinks = customLinks
+    ? customLinks.map((link, idx) => ({ label: link.label, href: link.href, index: idx }))
+    : defaultNavLinks
 
   return (
     <AnimatePresence>

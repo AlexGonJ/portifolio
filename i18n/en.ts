@@ -8,11 +8,11 @@ export const en = {
     socials: 'Socials',
   },
   hero: {
-    eyebrow: 'Strategic Design & Engineering — Lexon Digital',
+    eyebrow: 'Software Engineering, Systems & Websites — Lexon Digital',
     title1: 'Brands that sell more start with',
     title2: 'decisions that convert',
     description:
-      'Custom software engineering, high-converting websites, IT solutions and computer support for businesses seeking market leadership.',
+      'Custom software engineering, enterprise systems implementation and high-converting websites for businesses across Belo Horizonte, Diamantina and Minas Gerais.',
     ctaEyebrow: 'Next step',
     ctaLabel: 'Request a quote',
     ctaSecondaryLabel: 'See the work',
@@ -23,9 +23,9 @@ export const en = {
   },
   about: {
     title:
-      'We engineer custom software, build high-performance websites, and provide enterprise IT support to accelerate your company.',
+      'Custom software engineering, systems implementation and high-performance websites for companies aiming for scale and leadership.',
     description:
-      'Lexon Digital combines high-performance software engineering, conversion-focused web development, IT management, and computer systems support. Serving clients across Belo Horizonte, Diamantina, and throughout Brazil and worldwide.',
+      'Lexon Digital is a software engineering company that develops and deploys custom web systems (ERP, CRM, SaaS), API integrations and lightning-fast Google SEO websites. Strategically serving Belo Horizonte, Diamantina and Minas Gerais, we also provide IT infrastructure and digital positioning to support your operation.',
     ctaText: 'Explore our process',
     availableText: 'Agency Structure',
   },
@@ -33,30 +33,30 @@ export const en = {
     label: 'Services & Solutions',
     title: 'What we build for your business.',
     description:
-      'Complete solutions in software engineering, website development, IT infrastructure, and technical support designed to drive scalable growth.',
+      'Complete solutions in software engineering, system creation, web development and technology focused on operational efficiency and sales.',
     items: [
       {
-        title: 'Software & Website Development',
+        title: 'Software Engineering & System Development',
         description:
-          'Institutional websites, high-converting landing pages, and bespoke software/ERP systems with maximum performance and SEO.',
-        details: ['Custom Software & Web Systems', 'Websites & High-Converting Landing Pages', 'Advanced Google SEO Optimization', 'Serving BH, Diamantina & Nationwide'],
+          'Bespoke software development, enterprise web systems, ERP, CRM and scalable platforms tailored to your business rules.',
+        details: ['Custom Software & Web Systems', 'System Deployment & API Integrations', 'Scalable & Secure Architecture', 'Serving BH, Diamantina & MG'],
         link: '/servicos/desenvolvimento',
         isExternal: false
       },
       {
-        title: 'E-commerce',
+        title: 'High-Conversion Websites & E-commerce',
         description:
-          'Complete, scalable online stores with high-conversion checkout, catalog management, and payment and shipping integrations.',
-        details: ['Custom online stores', 'Fast high-conversion checkout', 'Payment & shipping integration', 'Product & inventory management'],
-        link: '/servicos/desenvolvimento#ecommerce',
+          'High-speed institutional websites, online stores and landing pages built to convert visitors into customers and dominate Google rankings.',
+        details: ['Professional Website Creation', 'Advanced Google SEO Optimization', 'E-commerce & Online Stores', 'High-Converting Landing Pages'],
+        link: '/servicos/desenvolvimento#sites',
         isExternal: false
       },
       {
-        title: 'Marketing & Image',
+        title: 'Tax Invoice System',
         description:
-          'Complete design and audiovisual solutions: logo creation, branding, video recording/editing, Instagram posts, and visual communication (signs, facades, t-shirts).',
-        details: ['Branding & Logos', 'Social Media & Banners', 'Video Recording & Editing', 'Signs, Facades & T-shirts'],
-        link: '/servicos/marketing-imagem',
+          'Practical and secure invoice issuer, integrated with tax authorities to speed up your business billing.',
+        details: ['Simplified issuance', 'Secure cloud storage', 'Accounting integration'],
+        link: '/servicos/sistema-fiscal',
         isExternal: false
       },
       {
@@ -66,14 +66,6 @@ export const en = {
         details: ['Automatic reminders (WhatsApp)', 'Team and schedule management', 'Advance payment'],
         link: 'https://lexonagendamento.vercel.app/',
         isExternal: true
-      },
-      {
-        title: 'Tax Invoice System',
-        description:
-          'Practical and secure invoice issuer, integrated with tax authorities to speed up your business billing.',
-        details: ['Simplified issuance', 'Secure cloud storage', 'Accounting integration'],
-        link: '/servicos/sistema-fiscal',
-        isExternal: false
       },
       {
         title: 'Automations & Smart Chatbots',
@@ -86,9 +78,17 @@ export const en = {
       {
         title: 'IT Support & Systems Management',
         description:
-          'Expert IT support, preventive maintenance, infrastructure management, and continuous evolution for business operations.',
-        details: ['IT Support & Systems Maintenance', 'Corporate IT solutions', 'Serving BH, Diamantina & Nationwide'],
+          'Expert technical support, ongoing software maintenance, corporate IT consulting, and infrastructure management.',
+        details: ['Systems & Servers Maintenance', 'Corporate IT Support', 'Serving Diamantina, BH & Nationwide'],
         link: '/servicos/suporte-ti',
+        isExternal: false
+      },
+      {
+        title: 'Marketing & Digital Positioning',
+        description:
+          'Strategic branding, corporate visual identity and digital assets crafted to elevate brand value and drive sales.',
+        details: ['Branding & Visual Identity', 'Strategic Design & Assets', 'Integrated Visual Identity'],
+        link: '/servicos/marketing-imagem',
         isExternal: false
       },
     ],
@@ -108,23 +108,23 @@ export const en = {
     meta1: 'Strategy & execution',
     meta2: '03 Pillars — 05 Case Studies',
     kicker: 'What I do for you • Selected Work',
-    heading: 'Capabilities proven by real projects in production.',
+    heading: 'Strategic delivery proven by real projects.',
     subhead:
-      'Hover or select a project inside each pillar to preview the case study, or click to explore the full execution.',
-    casesLabel: 'Selected projects in this pillar',
+      'Switch between pillars to see live execution or click to open the complete case study.',
+    casesLabel: 'Projects selected in this pillar',
     viewCase: 'View case',
     viewCursor: 'VIEW',
-    moreWork: 'Explore all 05 projects',
+    moreWork: 'View all 05 projects',
     bottomNote:
-      'Web, branding and digital marketing aligned to a single goal: more revenue for your business.',
+      'Software engineering, branding and systems aligned to a single goal: higher revenue for your business.',
     slides: [
       {
         id: '01',
-        eyebrow: 'Webdesign, Systems & E-commerce',
+        eyebrow: 'Web Design, Systems & E-commerce',
         title: 'Websites, stores and systems built to convert.',
         description:
-          'Fast architecture, SEO and high-craft UX designed to turn visitors into clients.',
-        accent: 'Performance, SEO & conversion',
+          'Fast architecture, SEO and premium design to turn clicks into clients.',
+        accent: 'Performance, SEO and conversion',
         cases: [
           {
             title: 'Localiza Multas',
@@ -145,34 +145,34 @@ export const en = {
       {
         id: '02',
         eyebrow: 'Branding & Visual Identity',
-        title: 'Brands that sell before a single word is read.',
+        title: 'Brands that sell before the first word.',
         description:
-          'Visual identity, typography and commercial storefronts crafted to command premium value.',
-        accent: 'Brand, positioning & value',
+          'Visual identity, typography and physical branding built to convey premium value.',
+        accent: 'Brand, positioning and value',
         cases: [
           {
-            title: 'Dra. Aline Gonçalves',
+            title: 'Dr. Aline Gonçalves',
             role: 'Brand Identity',
             year: '2026',
             tags: ['Branding', 'Identity', 'Strategy'],
             href: '/work/aline-goncalves',
           },
           {
-            title: 'Via Bike Rebranding',
-            role: 'Brand & 3D Storefront',
+            title: 'Rebranding Via Bike',
+            role: 'Brand & 3D Facade',
             year: '2026',
-            tags: ['Rebranding', 'Storefront', 'Signage'],
+            tags: ['Rebranding', 'Facade', 'Signage'],
             href: '/work/via-bike',
           },
         ],
       },
       {
         id: '03',
-        eyebrow: 'Creative Direction & Digital Marketing',
+        eyebrow: 'Creative Direction & Visual Marketing',
         title: 'Visual direction that turns attention into revenue.',
         description:
-          'Immersive editorial web platforms, video production and campaigns built to spark desire.',
-        accent: 'Motion, campaigns & sales',
+          'Immersive editorial platforms, video and campaigns designed to spark desire.',
+        accent: 'Motion, content and sales',
         cases: [
           {
             title: 'Moda Agency',
@@ -182,7 +182,7 @@ export const en = {
             href: '/work/moda-agency',
           },
           {
-            title: 'Via Bike Campaign',
+            title: 'Via Bike — Campaign',
             role: 'Audiovisual & Campaign',
             year: '2026',
             tags: ['Video', 'Campaign', 'Direction'],
@@ -197,34 +197,34 @@ export const en = {
     track1: 'DESIGN THAT SELLS • ',
     track2: 'BRANDS THAT GROW • ',
     track3: 'REAL RESULTS • ',
-    statement1: "It's not just beautiful.",
-    statement2: "It's profitable.",
+    statement1: 'Not just pretty.',
+    statement2: 'It generates profit.',
     support:
-      'Before any pixel, I evaluate your business. Every project starts with a strategic analysis, from brand positioning to team operations. The result is a tailored solution: design that sells, systems that organize, and tools that make your company run better.',
+      'Before a single pixel, we evaluate your business. Every project begins with a strategic analysis of your brand positioning and internal workflow. The result is a tailor-made system: software that organizes, design that sells, and tools that make your business scale.',
   },
   contact: {
     label: 'Next step',
     title1: 'Your growth',
     title2: 'starts here',
     asideLead:
-      "Ready for a website that converts, a brand that sells, and a digital presence that drives results? Let's talk.",
+      'Ready for a high-converting website, custom software and digital systems that generate real revenue? Let\'s talk.',
     asideMeta1: 'Brazil / Remote',
     asideMeta2: 'Response within 24h',
   },
   resultCards: {
     cards: [
-      { number: '60+', label: 'Projects that drove results' },
-      { number: '+32%', label: 'Average growth with strategic design' },
-      { number: '3x', label: 'Average increase in conversion' },
-      { number: '5+', label: 'Years transforming businesses' },
+      { number: '60+', label: 'Projects delivering real business results' },
+      { number: '+32%', label: 'Average growth with strategic software & design' },
+      { number: '3x', label: 'Average conversion boost' },
+      { number: '5+', label: 'Years scaling digital operations' },
     ],
   },
   contactForm: {
-    namePlaceholder: "What's your name?",
+    namePlaceholder: 'What is your name?',
     emailPlaceholder: 'Your email address',
-    phonePlaceholder: 'Phone / WhatsApp number',
-    serviceLabel: 'What service do you need?',
-    serviceWebsite: 'Website / System',
+    phonePlaceholder: 'Phone / WhatsApp with area code',
+    serviceLabel: 'Which service do you need?',
+    serviceWebsite: 'Website / Software System',
     serviceBranding: 'Branding',
     serviceMarketing: 'Marketing',
     serviceOther: 'Other',
@@ -243,24 +243,24 @@ export const en = {
     title: 'Frequently asked questions.',
     questions: [
       {
-        q: 'What return can I expect from investing with Lexon Digital?',
-        a: "Clients report notable increases in conversions and brand valuation after launch. Our solutions blend high-performance software engineering with strategic design to maximize ROI and operational velocity.",
+        q: 'How does custom software development and systems implementation work?',
+        a: "We develop customized enterprise systems (ERP, CRM, SaaS, web platforms and API integrations) and handle full deployment: process diagnostics, data migration from spreadsheets/legacy tools, configuration, and team training.",
       },
       {
         q: 'Why invest in custom software and bespoke websites instead of templates or generic AI?',
-        a: "Templates and generic tools deliver sluggish, generic outputs that fail to reflect your business value. Custom engineering ensures millisecond speed, dominant Google SEO, and flawless execution tailored to your specific business logic.",
+        a: "Custom software and websites have no artificial limitations and are built precisely for your unique business operations. You avoid per-user monthly fees, ensure millisecond load times, dominate Google SEO, and achieve superior conversion rates.",
       },
       {
-        q: 'Does Lexon Digital serve companies in Belo Horizonte and Diamantina?',
-        a: 'Yes! We have an established regional presence in Belo Horizonte (BH), Diamantina, and throughout Minas Gerais, delivering software development, website creation, IT support, and enterprise systems, as well as nationwide and global remote delivery.',
+        q: 'Does Lexon Digital serve companies in Belo Horizonte and Diamantina - MG?',
+        a: 'Yes! We maintain an active presence in Belo Horizonte (BH), Diamantina, and across Minas Gerais, providing software engineering, web development, and systems implementation, as well as serving clients throughout Brazil.',
       },
       {
-        q: 'Does Lexon Digital develop custom software and provide IT support, or just web design?',
-        a: "We deliver full-cycle solutions: from strategic positioning and high-converting websites to complex software engineering, ERP/CRM systems, continuous IT support, and cloud infrastructure.",
+        q: 'Does Lexon Digital develop software and also provide websites and IT support?',
+        a: "Yes. Our core business is Software Engineering, Systems Implementation, and High-Performance Web Development. As complementary support for your operations, we provide ongoing IT maintenance, cloud infrastructure, and visual brand assets.",
       },
       {
         q: 'What is the average project timeline and process?',
-        a: 'Projects typically span 2 to 8 weeks through structured phases: Discovery (strategic immersion), Demo (UI/UX architecture and prototyping), Build (software engineering and SEO), and Validation with continuous support.',
+        a: 'Projects typically span 2 to 8 weeks through structured phases: Discovery (strategic immersion), Architecture & Prototype, Build (software engineering and SEO), and Validation with continuous support.',
       },
     ],
     ctaText: 'Questions resolved? Let\'s talk',
@@ -288,7 +288,7 @@ export const en = {
     ],
   },
   footer: {
-    topLine1: 'Strategic projects for brands that want to sell more',
+    topLine1: 'Software engineering, enterprise systems and high-performance websites',
     topLine2: 'Available in Belo Horizonte, Diamantina & Worldwide',
     kicker: 'Final step',
     title1: 'YOUR RESULT',

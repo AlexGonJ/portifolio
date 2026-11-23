@@ -25,26 +25,42 @@
     }
   }
 
-  /* Estilizando o ScrollReveal */
-  .customH2 {
+  .wordWrapper {
+    display: inline-block;
+    white-space: nowrap;
+  }
+
+  .space {
+    display: inline;
+  }
+
+  .aboutHeading {
     margin: 0;
-    :global(.scroll-reveal-text) {
-      font-size: var(--step-3) !important;
-      font-weight: 400 !important;
-      line-height: 1.2 !important;
-      letter-spacing: -0.02em;
-      text-align: left;
+    font-size: clamp(2rem, 3.4vw, 3.6rem);
+    font-weight: 500;
+    line-height: 1.14;
+    letter-spacing: -0.035em;
+    color: var(--color-ink, #0b0b0e);
+    text-align: left;
+
+    .titleWord {
+      display: inline-block;
+      will-change: transform, opacity, filter;
     }
   }
 
-  .customP {
+  .aboutParagraph {
     margin: 0;
-    :global(.scroll-reveal-text) {
-      font-size: var(--step-1) !important;
-      font-weight: 400 !important;
-      line-height: 1.6 !important;
-      opacity: 0.8;
-      text-align: left;
+    font-size: clamp(1.05rem, 1.25vw, 1.25rem);
+    font-weight: 400;
+    line-height: 1.65;
+    letter-spacing: -0.01em;
+    color: rgba(13, 13, 16, 0.76);
+    text-align: left;
+
+    .descWord {
+      display: inline-block;
+      will-change: transform, opacity, filter;
     }
   }
 
@@ -57,16 +73,31 @@
 
   .aboutCta {
     @include vars.btn-outline-light;
-    padding: 0.9rem 2.2rem;
+    padding: 0.95rem 2.4rem;
     font-size: 1rem;
+    font-weight: 500;
     width: fit-content;
+    border-radius: 999px;
+    background: #0b0b0d;
+    color: #ffffff;
+    border: 1px solid #0b0b0d;
+    box-shadow: 0 10px 25px -10px rgba(11, 11, 13, 0.4);
+    transition: all 0.35s ease;
 
     .aboutCtaIcon {
       @include vars.arrow-icon-diagonal;
+      stroke: currentColor;
     }
 
-    &:hover .aboutCtaIcon {
-      transform: translate3d(3px, -3px, 0);
+    &:hover {
+      background: #222228;
+      border-color: #222228;
+      transform: translateY(-2px);
+      box-shadow: 0 14px 30px -10px rgba(11, 11, 13, 0.55);
+
+      .aboutCtaIcon {
+        transform: translate3d(3px, -3px, 0);
+      }
     }
   }
 }
@@ -78,7 +109,7 @@
     gap: 2rem;
     padding: 4rem 6vw;
   }
-  
+
   .about .aboutCta {
     width: 100%;
     justify-content: center;

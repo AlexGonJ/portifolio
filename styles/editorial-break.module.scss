@@ -44,12 +44,14 @@
   gap: 0.15rem;
   padding: 0 8vw;
   margin-top: 1.5rem;
+  overflow: clip;
 
   p {
     font-size: clamp(1.8rem, 3.6vw, 3.3rem);
     line-height: 0.98;
     letter-spacing: -0.04em;
     color: rgba(13, 13, 13, 0.92);
+    will-change: transform, opacity, filter;
 
     &:last-child {
       color: rgba(159, 118, 37, 0.892);
@@ -70,6 +72,20 @@
   margin-left: auto;
   margin-right: 8vw;
   text-align: right;
+
+  .wordWrapper {
+    display: inline-block;
+    white-space: nowrap;
+  }
+
+  .supportWord {
+    display: inline-block;
+    will-change: transform, opacity, filter;
+  }
+
+  .space {
+    display: inline;
+  }
 
   @media (max-width: 768px) {
     margin-top: 3rem;
