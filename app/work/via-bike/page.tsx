@@ -7,18 +7,14 @@ import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
-import Loader from '@/components/Loader'
 import styles from '@/styles/via-project.module.scss'
 
 export default function ViaBikeProject() {
-  const [isLoading, setIsLoading] = useState(true)
   const [isPlayingVideo1, setIsPlayingVideo1] = useState(false)
   const [isPlayingVideo2, setIsPlayingVideo2] = useState(false)
   const [isPlayingVideo3, setIsPlayingVideo3] = useState(false)
 
   useEffect(() => {
-    if (isLoading) return
-
     gsap.registerPlugin(ScrollTrigger)
 
     const ctx = gsap.context(() => {
@@ -35,13 +31,11 @@ export default function ViaBikeProject() {
     return () => {
       ctx.revert()
     }
-  }, [isLoading])
+  }, [])
 
   return (
     <>
-      {isLoading && <Loader onComplete={() => setIsLoading(false)} />}
-
-      <div className="smooth-wrapper" style={{ opacity: isLoading ? 0 : 1 }}>
+      <div className="smooth-wrapper">
         <main style={{ backgroundColor: '#0b0c10', position: 'relative', zIndex: 1 }}>
           <Navbar isProjectPage={true} />
 

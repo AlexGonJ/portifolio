@@ -8,7 +8,6 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { motion, AnimatePresence } from 'framer-motion'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
-import Loader from '@/components/Loader'
 import { useLanguage } from '@/i18n/LanguageContext'
 import styles from '@/styles/products.module.scss'
 
@@ -386,7 +385,6 @@ const productsData: Product[] = [
 ]
 
 export default function ProductsPage() {
-  const [isLoading, setIsLoading] = useState(true)
   const { lang } = useLanguage()
   const heroRef = useRef<HTMLElement>(null)
   const galleryRef = useRef<HTMLDivElement>(null)
@@ -570,8 +568,6 @@ export default function ProductsPage() {
 
   // Animation lifecycle
   useEffect(() => {
-    if (isLoading) return
-
     gsap.registerPlugin(ScrollTrigger)
 
     const ctx = gsap.context(() => {
@@ -631,13 +627,11 @@ export default function ProductsPage() {
     setTimeout(() => ScrollTrigger.refresh(), 500)
 
     return () => ctx.revert()
-  }, [isLoading])
+  }, [])
 
   return (
     <>
-      {isLoading && <Loader onComplete={() => setIsLoading(false)} />}
-
-      <div className="smooth-wrapper" style={{ opacity: isLoading ? 0 : 1 }}>
+      <div className="smooth-wrapper">
         <main className={styles.productsPage}>
           <Navbar />
 

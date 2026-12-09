@@ -1,13 +1,12 @@
 'use client'
 
-import { useEffect, useState, useRef } from 'react'
+import { useEffect, useRef } from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import Navbar from '../../components/Navbar'
 import Footer from '../../components/Footer'
-import Loader from '../../components/Loader'
 import styles from './sobre.module.scss'
 
 const processSteps = [
@@ -142,12 +141,9 @@ const featuredProjects = [
 ]
 
 export default function Sobre() {
-  const [isLoading, setIsLoading] = useState(true)
   const mainRef = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
-    if (isLoading) return
-
     gsap.registerPlugin(ScrollTrigger)
 
     const ctx = gsap.context(() => {
@@ -230,13 +226,11 @@ export default function Sobre() {
     return () => {
       ctx.revert()
     }
-  }, [isLoading])
+  }, [])
 
   return (
     <>
-      {isLoading && <Loader onComplete={() => setIsLoading(false)} />}
-
-      <div className="smooth-wrapper" style={{ opacity: isLoading ? 0 : 1 }}>
+      <div className="smooth-wrapper">
         <main className={styles.aboutPage} ref={mainRef}>
           <Navbar />
 

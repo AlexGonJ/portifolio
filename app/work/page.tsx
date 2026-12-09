@@ -1,13 +1,12 @@
 'use client'
 
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useRef } from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
-import Loader from '@/components/Loader'
 import { useLanguage } from '@/i18n/LanguageContext'
 import styles from '@/styles/work-list.module.scss'
 
@@ -105,7 +104,6 @@ const allProjects = [
 ]
 
 export default function WorkPage() {
-  const [isLoading, setIsLoading] = useState(true)
   const { lang } = useLanguage()
   const heroRef = useRef<HTMLElement>(null)
   const galleryRef = useRef<HTMLDivElement>(null)
@@ -135,8 +133,6 @@ export default function WorkPage() {
   const t = pageText[lang]
 
   useEffect(() => {
-    if (isLoading) return
-
     gsap.registerPlugin(ScrollTrigger)
 
     const ctx = gsap.context(() => {
@@ -210,13 +206,11 @@ export default function WorkPage() {
     setTimeout(() => ScrollTrigger.refresh(), 600)
 
     return () => ctx.revert()
-  }, [isLoading])
+  }, [])
 
   return (
     <>
-      {isLoading && <Loader onComplete={() => setIsLoading(false)} />}
-
-      <div className="smooth-wrapper" style={{ opacity: isLoading ? 0 : 1 }}>
+      <div className="smooth-wrapper">
         <main style={{ backgroundColor: '#fff', position: 'relative', zIndex: 1 }}>
           <Navbar />
 

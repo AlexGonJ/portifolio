@@ -1,23 +1,18 @@
 'use client'
 
-import { useEffect, useState } from 'react'
+import { useEffect } from 'react'
 import Image from 'next/image'
 import { usePixelCustomEvent } from '@/hooks/usePixelCustomEvent'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
-import Loader from '@/components/Loader'
 import styles from '@/styles/project-page.module.scss'
 
 export default function SuporteTiPage() {
-  const [isLoading, setIsLoading] = useState(true)
-
   usePixelCustomEvent('ViewSuporteTI')
 
   useEffect(() => {
-    if (isLoading) return
-
     gsap.registerPlugin(ScrollTrigger)
 
     const ctx = gsap.context(() => {
@@ -33,13 +28,11 @@ export default function SuporteTiPage() {
     return () => {
       ctx.revert()
     }
-  }, [isLoading])
+  }, [])
 
   return (
     <>
-      {isLoading && <Loader onComplete={() => setIsLoading(false)} />}
-
-      <div className="smooth-wrapper" style={{ opacity: isLoading ? 0 : 1 }}>
+      <div className="smooth-wrapper">
         <main style={{ backgroundColor: '#F5F3EF', position: 'relative', zIndex: 1 }}>
           <Navbar isProjectPage={true} />
 

@@ -7,7 +7,6 @@ import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
-import Loader from '@/components/Loader'
 import styles from '@/styles/marketing-imagem.module.scss'
 import { useLanguage } from '@/i18n/LanguageContext'
 
@@ -302,7 +301,6 @@ const SERVICES_DATA: { [category: string]: ServiceItem[] } = {
 const WHATSAPP_PHONE = '5538999023012'
 
 export default function MarketingImagemPage() {
-  const [isLoading, setIsLoading] = useState(true)
   const { t, lang } = useLanguage()
 
   usePixelCustomEvent('ViewMarketingImagem')
@@ -312,8 +310,6 @@ export default function MarketingImagemPage() {
   const [showNoticeModal, setShowNoticeModal] = useState(false)
 
   useEffect(() => {
-    if (isLoading) return
-
     gsap.registerPlugin(ScrollTrigger)
 
     const ctx = gsap.context(() => {
@@ -330,7 +326,7 @@ export default function MarketingImagemPage() {
     return () => {
       ctx.revert()
     }
-  }, [isLoading])
+  }, [])
 
   // Initialize selections state
   useEffect(() => {
@@ -440,9 +436,7 @@ export default function MarketingImagemPage() {
 
   return (
     <>
-      {isLoading && <Loader onComplete={() => setIsLoading(false)} />}
-
-      <div className="smooth-wrapper" style={{ opacity: isLoading ? 0 : 1 }}>
+      <div className="smooth-wrapper">
         <main className={styles.marketingPage}>
           <Navbar isProjectPage={true} />
 
