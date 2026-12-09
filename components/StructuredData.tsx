@@ -12,7 +12,7 @@ export default function StructuredData() {
       'Lexon Digital Diamantina e BH',
     ],
     url: SITE_URL,
-    logo: `${SITE_URL}/lexon.jpeg`,
+    logo: `${SITE_URL}/lexon-logo-512.png`,
     image: `${SITE_URL}/og-image.png`,
     description: SEO_CONFIG.description,
     email: SEO_CONFIG.contact.email,

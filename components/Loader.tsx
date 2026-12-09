@@ -22,29 +22,14 @@ import styles from '../styles/loader.module.scss'
 */
 
 export default function Loader({ onComplete }: { onComplete: () => void }) {
-  const loaderRef  = useRef<HTMLDivElement>(null)
+  const loaderRef = useRef<HTMLDivElement>(null)
   const wordmarkRef = useRef<HTMLDivElement>(null)
-  const piece1Ref  = useRef<SVGPathElement>(null)
-  const piece2Ref  = useRef<SVGPathElement>(null)
-  const piece3Ref  = useRef<SVGPathElement>(null)
-  const piece4Ref  = useRef<SVGPathElement>(null)
+  const lPieceRef = useRef<SVGPathElement>(null)
+  const blockPieceRef = useRef<SVGRectElement>(null)
 
   useEffect(() => {
-    const pieces = [
-      piece1Ref.current,
-      piece2Ref.current,
-      piece3Ref.current,
-      piece4Ref.current,
-    ].filter(Boolean) as SVGPathElement[]
+    const pieces = [lPieceRef.current, blockPieceRef.current].filter(Boolean) as SVGElement[]
 
-    const animOrder = [
-      piece4Ref.current,
-      piece3Ref.current,
-      piece2Ref.current,
-      piece1Ref.current,
-    ].filter(Boolean) as SVGPathElement[]
-
-    // Inicia escondido e deslocado levemente para baixo para um efeito de subida elegante
     gsap.set(pieces, { opacity: 0, y: 15 })
     gsap.set(wordmarkRef.current, { opacity: 0, y: 10 })
 
@@ -59,27 +44,24 @@ export default function Loader({ onComplete }: { onComplete: () => void }) {
       },
     })
 
-    // Peças entram de baixo para cima com stagger
-    tl.to(animOrder, {
+    tl.to(pieces, {
       opacity: 1,
       y: 0,
       duration: 0.35,
-      stagger: 0.08,
+      stagger: 0.1,
       ease: 'power3.out',
     })
 
-    // Wordmark
     tl.to(wordmarkRef.current, { opacity: 1, y: 0, duration: 0.3, ease: 'power2.out' }, '-=0.15')
 
-    // Brilho rápido nas peças
     tl.to(pieces, {
-      filter: 'drop-shadow(0 0 8px rgba(255,255,255,0.7))',
+      filter: 'drop-shadow(0 0 8px rgba(247,248,250,0.65))',
       duration: 0.25,
       ease: 'power2.inOut',
-      stagger: 0.04,
+      stagger: 0.05,
     })
     tl.to(pieces, {
-      filter: 'drop-shadow(0 0 2px rgba(255,255,255,0.15))',
+      filter: 'drop-shadow(0 0 2px rgba(247,248,250,0.15))',
       duration: 0.2,
       ease: 'power2.inOut',
     })
@@ -92,59 +74,15 @@ export default function Loader({ onComplete }: { onComplete: () => void }) {
   return (
     <div ref={loaderRef} className={`loader-container ${styles.loader}`}>
       <div className={styles.content}>
-        {/*
-          SVG do ícone "L" da Lexon obtido de public/lexon.svg
-          Composto por 4 faces tridimensionais (haste esquerda, haste direita, pé superior e pé inferior)
-        */}
         <svg
           className={styles.logoIcon}
-          viewBox="0 0 132 154"
+          viewBox="0 0 64 64"
           xmlns="http://www.w3.org/2000/svg"
           fill="none"
+          aria-hidden="true"
         >
-          {/* Peça 1: Haste vertical esquerda */}
-          <path
-            ref={piece1Ref}
-            fillRule="evenodd"
-            clipRule="evenodd"
-            d="M29.4004 82.418V0.917969L0.400391 27.918V113.418L29.4004 82.418Z"
-            fill="rgba(255, 255, 255, 0.95)"
-            stroke="#0a0a0a"
-            strokeWidth="0.8"
-          />
-
-          {/* Peça 2: Haste vertical direita/interna */}
-          <path
-            ref={piece2Ref}
-            fillRule="evenodd"
-            clipRule="evenodd"
-            d="M39.9004 108.418V0.917969L69.4004 27.918V82.418L39.9004 108.418Z"
-            fill="rgba(255, 255, 255, 0.7)"
-            stroke="#0a0a0a"
-            strokeWidth="0.8"
-          />
-
-          {/* Peça 3: Pé horizontal superior */}
-          <path
-            ref={piece3Ref}
-            fillRule="evenodd"
-            clipRule="evenodd"
-            d="M47.4004 115.418L77.4004 86.418H122.4V115.418H47.4004Z"
-            fill="rgba(255, 255, 255, 0.85)"
-            stroke="#0a0a0a"
-            strokeWidth="0.8"
-          />
-
-          {/* Peça 4: Base horizontal inferior */}
-          <path
-            ref={piece4Ref}
-            fillRule="evenodd"
-            clipRule="evenodd"
-            d="M29.4004 124.418V93.918L0.400391 124.418V131.418L25.4004 152.418C63.5671 152.918 138.1 153.618 130.9 152.418C123.7 151.218 114.567 133.251 110.9 124.418H29.4004Z"
-            fill="rgba(255, 255, 255, 0.55)"
-            stroke="#0a0a0a"
-            strokeWidth="0.8"
-          />
+          <path ref={lPieceRef} d="M8 8 H21 V43 H56 V56 H8 Z" fill="#F7F8FA" />
+          <rect ref={blockPieceRef} x="36" y="8" width="20" height="20" fill="#F7F8FA" />
         </svg>
 
         {/* Wordmark */}

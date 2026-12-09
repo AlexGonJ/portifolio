@@ -84,8 +84,8 @@ export default function TestimonialsSection() {
         {/* Top Row: Left Eyebrow + Right Section Title */}
         <div className="grid grid-cols-1 items-start gap-6 lg:grid-cols-12">
           <div className="lg:col-span-7">
-            <span className="inline-flex items-center gap-2 text-[13px] font-medium tracking-[-0.01em] text-[#0D0D0D]/55">
-              <span className="h-1.5 w-1.5 rounded-full bg-[#9F7625]" />
+            <span className="inline-flex items-center gap-2 text-[13px] font-medium tracking-[-0.01em] text-[#0F1117]/55">
+              <span className="h-1.5 w-1.5 rounded-none bg-[#9F7625]" />
               Impacto em Clientes Reais
             </span>
           </div>
@@ -142,7 +142,7 @@ export default function TestimonialsSection() {
               <div className="mt-8 flex items-center justify-between gap-4 border-t border-black/10 pt-5">
                 <Link
                   href={current.caseHref}
-                  className="inline-flex min-h-[44px] items-center gap-1.5 text-[14.5px] font-medium text-[#0D0D0D] underline decoration-[#9F7625]/55 underline-offset-4 transition-colors hover:decoration-[#9F7625]"
+                  className="inline-flex min-h-[44px] items-center gap-1.5 text-[14.5px] font-medium text-[#0F1117] underline decoration-[#9F7625]/55 underline-offset-4 transition-colors hover:decoration-[#9F7625]"
                 >
                   <span>{current.caseLabel}</span>
                   <span aria-hidden="true">↗</span>
@@ -213,7 +213,7 @@ export default function TestimonialsSection() {
                         <span className="truncate text-[13.5px] font-medium tracking-[-0.01em] text-white/95">
                           {item.id} · {item.clientName}
                         </span>
-                        <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#D4A243]" />
+                        <span className="h-1.5 w-1.5 shrink-0 rounded-none bg-[#D4A243]" />
                       </div>
 
                       <div

@@ -214,7 +214,7 @@ function PerspectiveGridSvg({
           <stop offset="100%" stopColor="#11131E" stopOpacity="0" />
         </radialGradient>
         <radialGradient id={amberOrbId} cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stopColor="#D4A243" stopOpacity="0.14" />
+          <stop offset="0%" stopColor="#94A3B8" stopOpacity="0.14" />
           <stop offset="100%" stopColor="#11131E" stopOpacity="0" />
         </radialGradient>
       </defs>
@@ -230,7 +230,7 @@ function PerspectiveGridSvg({
               cx={b.cx}
               cy={b.cy}
               r={b.r}
-              fill={b.amber ? '#D4A243' : '#7D87B8'}
+              fill={b.amber ? '#CBD5E1' : '#7D87B8'}
               fillOpacity={b.o}
             />
           ))}
@@ -394,7 +394,7 @@ function MonolithBeamsSvg({
           <stop offset="100%" stopColor="#11131E" stopOpacity="0" />
         </radialGradient>
         <radialGradient id={amberOrbId} cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stopColor="#D4A243" stopOpacity="0.14" />
+          <stop offset="0%" stopColor="#94A3B8" stopOpacity="0.14" />
           <stop offset="100%" stopColor="#11131E" stopOpacity="0" />
         </radialGradient>
       </defs>
@@ -404,7 +404,7 @@ function MonolithBeamsSvg({
           <circle cx="520" cy="240" r="190" fill={`url(#${slateOrbId})`} />
           <circle cx="340" cy="370" r="145" fill={`url(#${amberOrbId})`} />
           <circle cx="445" cy="185" r="11" fill="#7D87B8" fillOpacity="0.1" />
-          <circle cx="600" cy="315" r="16" fill="#D4A243" fillOpacity="0.09" />
+          <circle cx="600" cy="315" r="16" fill="#CBD5E1" fillOpacity="0.09" />
           <circle cx="290" cy="295" r="7" fill="#7D87B8" fillOpacity="0.12" />
         </g>
       )}

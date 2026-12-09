@@ -38,7 +38,7 @@ export default function HomeLanding() {
   return (
     <DiagnosticModalProvider>
       <div className="smooth-wrapper">
-        <main className="relative min-h-screen w-full overflow-x-clip bg-[#F5F5F7] font-[var(--font-sans)] text-[#0D0D0D] antialiased">
+        <main className="relative min-h-screen w-full overflow-x-clip bg-[#F7F8FA] font-[var(--font-sans)] text-[#0F1117] antialiased">
           {/* 1. Navbar + 5-Second Clarity Hero */}
           <Hero />
 

@@ -256,7 +256,7 @@ export function DiagnosticModalProvider({ children }: { children: ReactNode }) {
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: 12, scale: 0.98 }}
               transition={{ duration: 0.24, ease: [0.22, 1, 0.36, 1] }}
-              className="relative z-10 w-full max-w-[580px] overflow-hidden rounded-[4px] border border-white/15 bg-[#0B0B0E] text-white shadow-[0_28px_90px_rgba(0,0,0,0.85)]"
+              className="relative z-10 w-full max-w-[580px] overflow-hidden rounded-[4px] border border-white/15 bg-[#090A0D] text-white shadow-[0_28px_90px_rgba(0,0,0,0.85)]"
             >
               {/* Top Progress Bar */}
               <div className="h-[2px] w-full bg-white/10">
@@ -483,14 +483,14 @@ export function DiagnosticModalProvider({ children }: { children: ReactNode }) {
                     <button
                       type="submit"
                       disabled={isSubmitting}
-                      className="group mt-1 flex h-[42px] w-full items-center justify-between rounded-[2px] bg-white pl-4 pr-1.5 text-[13px] font-medium text-[#09090B] transition-all hover:bg-zinc-100 disabled:opacity-60"
+                      className="group mt-1 flex h-[42px] w-full items-center justify-between rounded-[2px] bg-[#F7F8FA] pl-4 pr-1.5 text-[13px] font-medium text-[#090A0D] transition-all hover:bg-white disabled:opacity-60"
                     >
                       <span>
                         {isSubmitting
                           ? 'Preparando atendimento...'
                           : 'Falar Direto com Especialista no WhatsApp'}
                       </span>
-                      <span className="flex h-[32px] w-[32px] items-center justify-center rounded-[1px] bg-[#09090B] text-white transition-transform duration-200 group-hover:translate-x-0.5">
+                      <span className="flex h-[32px] w-[32px] items-center justify-center rounded-[1px] bg-[#090A0D] text-white transition-transform duration-200 group-hover:translate-x-0.5">
                         →
                       </span>
                     </button>
@@ -525,7 +525,7 @@ export function DiagnosticModalProvider({ children }: { children: ReactNode }) {
                         href={whatsAppUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex h-10 items-center justify-center gap-2 rounded-[2px] bg-white px-5 text-[12.5px] font-medium text-[#09090B] transition-colors hover:bg-zinc-100"
+                        className="inline-flex h-10 items-center justify-center gap-2 rounded-[2px] bg-[#F7F8FA] px-5 text-[12.5px] font-medium text-[#090A0D] transition-colors hover:bg-white"
                       >
                         Abrir WhatsApp Novamente →
                       </a>

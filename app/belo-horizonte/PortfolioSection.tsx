@@ -118,10 +118,10 @@ export default function PortfolioSection() {
       <div className="relative z-10 mt-10 flex flex-wrap items-center justify-center gap-3 px-6 lg:mt-12">
         <Link
           href="/work"
-          className="group inline-flex h-[40px] items-center gap-3 rounded-[2px] bg-white pl-4 pr-1.5 text-[12px] font-medium tracking-[-0.01em] text-[#11131E] transition-all hover:bg-[#EFEFF2] lg:h-[42px] lg:text-[12.5px]"
+          className="group inline-flex h-[40px] items-center gap-3 rounded-[2px] bg-[#F7F8FA] pl-4 pr-1.5 text-[12px] font-medium tracking-[-0.01em] text-[#090A0D] transition-all hover:bg-white lg:h-[42px] lg:text-[12.5px]"
         >
           <span>Ver Todos os Estudos de Caso</span>
-          <span className="flex h-[28px] w-[28px] items-center justify-center rounded-[1px] bg-[#11131E] text-white transition-transform duration-200 group-hover:translate-x-0.5">
+          <span className="flex h-[28px] w-[28px] items-center justify-center rounded-[1px] bg-[#090A0D] text-white transition-transform duration-200 group-hover:translate-x-0.5">
             <svg width="12" height="12" viewBox="0 0 16 16" fill="none" className="h-3 w-3">
               <path
                 d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12"

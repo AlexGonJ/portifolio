@@ -142,7 +142,7 @@ export default function ManifestoSection() {
               </div>
 
               <div className="px-6 pt-8 pb-6 lg:pt-10">
-                <div className="font-[var(--font-display)] text-[36px] font-semibold leading-none tracking-[-0.035em] text-[#0D0D0D] lg:text-[42px]">
+                <div className="font-[var(--font-display)] tabular-nums text-[36px] font-semibold leading-none tracking-[-0.035em] text-[#0F1117] lg:text-[42px]">
                   60<span className="text-[#9F7625]">+</span>
                 </div>
                 <p className="mt-3 text-[14.5px] font-normal leading-[1.55] tracking-[-0.01em] text-[#0D0D0D]/68">
@@ -158,7 +158,7 @@ export default function ManifestoSection() {
                 className="pointer-events-none absolute inset-0 opacity-60"
                 style={{
                   background:
-                    'radial-gradient(circle at 85% 85%, rgba(212,162,67,0.16) 0%, transparent 58%)',
+                    'radial-gradient(circle at 85% 85%, rgba(255,255,255,0.07) 0%, transparent 58%)',
                 }}
               />
 
@@ -182,7 +182,7 @@ export default function ManifestoSection() {
               </div>
 
               <div className="relative z-10 px-6 pt-8 pb-6 lg:pt-10">
-                <div className="font-[var(--font-display)] text-[36px] font-semibold leading-none tracking-[-0.035em] text-white lg:text-[42px]">
+                <div className="font-[var(--font-display)] tabular-nums text-[36px] font-semibold leading-none tracking-[-0.035em] text-white lg:text-[42px]">
                   04 <span className="text-[#D4A243]">Pilares</span>
                 </div>
                 <p className="mt-3 text-[14.5px] font-normal leading-[1.55] tracking-[-0.01em] text-white/75">
@@ -206,7 +206,7 @@ export default function ManifestoSection() {
               </div>
 
               <div className="px-6 pt-8 pb-6 lg:pt-10">
-                <div className="font-[var(--font-display)] text-[36px] font-semibold leading-none tracking-[-0.035em] text-[#0D0D0D] lg:text-[42px]">
+                <div className="font-[var(--font-display)] tabular-nums text-[36px] font-semibold leading-none tracking-[-0.035em] text-[#0F1117] lg:text-[42px]">
                   2 a 6<span className="ml-1.5 text-[22px] font-normal text-[#8A641B]">sem.</span>
                 </div>
                 <p className="mt-3 text-[14.5px] font-normal leading-[1.55] tracking-[-0.01em] text-[#0D0D0D]/68">
@@ -222,7 +222,7 @@ export default function ManifestoSection() {
                 className="pointer-events-none absolute inset-0 opacity-60"
                 style={{
                   background:
-                    'radial-gradient(circle at 85% 20%, rgba(212,162,67,0.16) 0%, transparent 58%)',
+                    'radial-gradient(circle at 85% 20%, rgba(255,255,255,0.07) 0%, transparent 58%)',
                 }}
               />
 
@@ -233,7 +233,7 @@ export default function ManifestoSection() {
                       key={badge}
                       className="inline-flex w-fit items-center gap-2.5 rounded-[2px] border border-white/12 bg-white/[0.05] px-3 py-1.5 text-[12.5px] font-medium text-white/90"
                     >
-                      <span className="h-1.5 w-1.5 rounded-full bg-[#D4A243]" />
+                      <span className="h-1.5 w-1.5 rounded-none bg-[#D4A243]" />
                       <span>{badge}</span>
                     </div>
                   )
@@ -241,7 +241,7 @@ export default function ManifestoSection() {
               </div>
 
               <div className="relative z-10 px-6 pt-8 pb-6 lg:pt-10">
-                <div className="font-[var(--font-display)] text-[36px] font-semibold leading-none tracking-[-0.035em] text-white lg:text-[42px]">
+                <div className="font-[var(--font-display)] tabular-nums text-[36px] font-semibold leading-none tracking-[-0.035em] text-white lg:text-[42px]">
                   100<span className="font-normal text-[#D4A243]">%</span>
                 </div>
                 <p className="mt-3 text-[14.5px] font-normal leading-[1.55] tracking-[-0.01em] text-white/75">

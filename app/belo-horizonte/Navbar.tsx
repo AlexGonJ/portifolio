@@ -4,6 +4,7 @@ import { useState, useEffect } from 'react'
 import Link from 'next/link'
 import styles from '@/styles/navbar.module.scss'
 import SideMenu from '@/components/SideMenu'
+import LexonLogo from '@/components/LexonLogo'
 import { useDiagnosticModal } from './DiagnosticModalContext'
 
 const bhNavLinks = [
@@ -44,9 +45,10 @@ export default function BeloHorizonteNavbar() {
           <div className="flex flex-1 items-center justify-start">
             <Link
               href="/"
-              className="text-[19px] font-semibold leading-none tracking-[-0.03em] text-white transition-opacity hover:opacity-90 lg:text-[22px]"
+              aria-label="Lexon Digital — Início"
+              className="inline-flex items-center text-[#F7F8FA] transition-opacity hover:opacity-90"
             >
-              Lexon Digital
+              <LexonLogo variant="horizontal" size="sm" />
             </Link>
           </div>
 
@@ -105,10 +107,10 @@ export default function BeloHorizonteNavbar() {
                   subject: 'Diagnóstico Estratégico',
                 })
               }
-              className="group inline-flex h-[34px] cursor-pointer items-center gap-2 rounded-[2px] bg-white pl-3 pr-1 text-[11.5px] font-medium tracking-[-0.01em] text-[#09090B] transition-all hover:bg-zinc-100 sm:gap-2.5 sm:pl-3.5 sm:pr-1.5 sm:text-[12px] lg:h-[36px] lg:pl-4 lg:text-[13px]"
+              className="group inline-flex h-[34px] cursor-pointer items-center gap-2 rounded-[2px] bg-[#F7F8FA] pl-3 pr-1 text-[11.5px] font-medium tracking-[-0.01em] text-[#090A0D] transition-all hover:bg-white sm:gap-2.5 sm:pl-3.5 sm:pr-1.5 sm:text-[12px] lg:h-[36px] lg:pl-4 lg:text-[13px]"
             >
               <span>Solicitar Diagnóstico</span>
-              <span className="flex h-[24px] w-[24px] items-center justify-center rounded-[1px] bg-[#09090B] text-white transition-transform duration-200 group-hover:translate-x-0.5 lg:h-[26px] lg:w-[26px]">
+              <span className="flex h-[24px] w-[24px] items-center justify-center rounded-[1px] bg-[#090A0D] text-white transition-transform duration-200 group-hover:translate-x-0.5 lg:h-[26px] lg:w-[26px]">
                 <svg
                   width="12"
                   height="12"

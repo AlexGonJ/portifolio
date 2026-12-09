@@ -125,8 +125,8 @@ export default function DirectContactSection() {
         {/* TOP BLOCK: Direct Contact Formulary */}
         <div className="grid grid-cols-1 items-start gap-12 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-5">
-            <span className="inline-flex items-center gap-2 text-[13px] font-medium tracking-[-0.01em] text-[#0D0D0D]/55">
-              <span className="h-1.5 w-1.5 rounded-full bg-[#9F7625]" />
+            <span className="inline-flex items-center gap-2 text-[13px] font-medium tracking-[-0.01em] text-[#0F1117]/55">
+              <span className="h-1.5 w-1.5 rounded-none bg-[#9F7625]" />
               Contato Direto
             </span>
 
@@ -145,17 +145,17 @@ export default function DirectContactSection() {
               <div className="text-[12.5px] font-medium uppercase tracking-[0.06em] text-[#8A641B]">
                 Atendimento Direto no WhatsApp
               </div>
-              <p className="mt-1.5 text-[14.5px] text-[#0D0D0D]/72">
+              <p className="mt-1.5 text-[14.5px] text-[#0F1117]/72">
                 Resposta rápida em horário comercial por quem realmente executa o projeto.
               </p>
               <a
                 href="https://wa.me/5538999023012?text=Ol%C3%A1%20Alex!%20Vim%20pelo%20site%20da%20Lexon%20Digital%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto."
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group mt-4 inline-flex min-h-[44px] h-[44px] items-center gap-3 rounded-[2px] bg-[#11131E] pl-4 pr-1.5 text-[14px] font-medium text-white transition-all hover:bg-[#1a1d2d]"
+                className="group mt-4 inline-flex min-h-[44px] h-[44px] items-center gap-3 rounded-[2px] bg-[#0F1117] pl-4 pr-1.5 text-[14px] font-medium text-white transition-all hover:bg-[#1B202C]"
               >
                 <span>Conversar no WhatsApp</span>
-                <span className="flex h-[32px] w-[32px] items-center justify-center rounded-[1px] bg-white text-[#11131E] transition-transform duration-200 group-hover:translate-x-0.5">
+                <span className="flex h-[32px] w-[32px] items-center justify-center rounded-[1px] bg-white text-[#0F1117] transition-transform duration-200 group-hover:translate-x-0.5">
                   ↗
                 </span>
               </a>
@@ -165,13 +165,13 @@ export default function DirectContactSection() {
           <div className="rounded-[4px] bg-white p-6 shadow-[0_24px_60px_rgba(17,19,30,0.06)] ring-1 ring-black/[0.06] sm:p-9 lg:col-span-7 lg:p-11">
             {status === 'success' ? (
               <div className="py-10 text-center">
-                <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-full border border-[#9F7625]/30 bg-[#9F7625]/10 text-[20px] text-[#8A641B]">
+                <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-full border border-black/15 bg-black/[0.04] text-[20px] text-[#0F1117]">
                   ✓
                 </div>
-                <h3 className="mt-4 font-[var(--font-display)] text-[24px] font-medium tracking-[-0.02em] text-[#0D0D0D]">
+                <h3 className="mt-4 font-[var(--font-display)] text-[24px] font-medium tracking-[-0.02em] text-[#0F1117]">
                   Solicitação registrada com sucesso.
                 </h3>
-                <p className="mx-auto mt-2 max-w-[440px] text-[15px] leading-[1.65] text-[#0D0D0D]/68">
+                <p className="mx-auto mt-2 max-w-[440px] text-[15px] leading-[1.65] text-[#0F1117]/68">
                   Recebemos seus dados. Se quiser agilizar nossa conversa agora mesmo, clique abaixo
                   para abrir seu resumo direto no WhatsApp.
                 </p>
@@ -181,7 +181,7 @@ export default function DirectContactSection() {
                     href={waLink}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex min-h-[46px] h-[46px] items-center gap-2 rounded-[2px] bg-[#11131E] px-5 text-[14px] font-medium text-white transition-colors hover:bg-[#1a1d2d]"
+                    className="inline-flex min-h-[46px] h-[46px] items-center gap-2 rounded-[2px] bg-[#0F1117] px-5 text-[14px] font-medium text-white transition-colors hover:bg-[#1B202C]"
                   >
                     <span>Adiantar Conversa no WhatsApp →</span>
                   </a>
@@ -191,7 +191,7 @@ export default function DirectContactSection() {
                       setStatus('idle')
                       setMessage('')
                     }}
-                    className="inline-flex min-h-[46px] h-[46px] cursor-pointer items-center rounded-[2px] border border-black/15 px-4 text-[14px] font-medium text-[#0D0D0D]/80 hover:bg-black/5 hover:text-[#0D0D0D]"
+                    className="inline-flex min-h-[46px] h-[46px] cursor-pointer items-center rounded-[2px] border border-black/15 px-4 text-[14px] font-medium text-[#0F1117]/80 hover:bg-black/5 hover:text-[#0F1117]"
                   >
                     Enviar outra mensagem
                   </button>
@@ -202,7 +202,7 @@ export default function DirectContactSection() {
                 <div>
                   <label
                     htmlFor="direct-solution"
-                    className="mb-2 block text-[13.5px] font-medium text-[#0D0D0D]/80"
+                    className="mb-2 block text-[13.5px] font-medium text-[#0F1117]/80"
                   >
                     Qual solução você busca para sua empresa?
                   </label>
@@ -211,7 +211,7 @@ export default function DirectContactSection() {
                       id="direct-solution"
                       value={selectedSolution}
                       onChange={(e) => setSelectedSolution(e.target.value)}
-                      className="h-12 w-full appearance-none rounded-[2px] border border-black/15 bg-[#FAFAFC] pl-4 pr-10 text-[16px] text-[#0D0D0D] transition-colors focus:border-[#9F7625] focus:outline-none sm:text-[15px]"
+                      className="h-12 w-full appearance-none rounded-[2px] border border-black/15 bg-[#FAFAFC] pl-4 pr-10 text-[16px] text-[#0F1117] transition-colors focus:border-[#0F1117] focus:outline-none sm:text-[15px]"
                     >
                       {SOLUTION_OPTIONS.map((opt) => (
                         <option key={opt} value={opt} className="bg-white text-[#0D0D0D]">
@@ -243,14 +243,14 @@ export default function DirectContactSection() {
                       value={name}
                       onChange={(e) => setName(e.target.value)}
                       placeholder="Ex.: Ricardo Almeida"
-                      className="h-12 w-full rounded-[2px] border border-black/15 bg-[#FAFAFC] px-4 text-[16px] text-[#0D0D0D] placeholder:text-[#0D0D0D]/35 transition-colors focus:border-[#9F7625] focus:outline-none sm:text-[15px]"
+                      className="h-12 w-full rounded-[2px] border border-black/15 bg-[#FAFAFC] px-4 text-[16px] text-[#0F1117] placeholder:text-[#0F1117]/35 transition-colors focus:border-[#0F1117] focus:outline-none sm:text-[15px]"
                     />
                   </div>
 
                   <div>
                     <label
                       htmlFor="direct-company"
-                      className="mb-2 block text-[13.5px] font-medium text-[#0D0D0D]/80"
+                      className="mb-2 block text-[13.5px] font-medium text-[#0F1117]/80"
                     >
                       Empresa ou segmento
                     </label>
@@ -260,14 +260,14 @@ export default function DirectContactSection() {
                       value={company}
                       onChange={(e) => setCompany(e.target.value)}
                       placeholder="Nome da empresa"
-                      className="h-12 w-full rounded-[2px] border border-black/15 bg-[#FAFAFC] px-4 text-[16px] text-[#0D0D0D] placeholder:text-[#0D0D0D]/35 transition-colors focus:border-[#9F7625] focus:outline-none sm:text-[15px]"
+                      className="h-12 w-full rounded-[2px] border border-black/15 bg-[#FAFAFC] px-4 text-[16px] text-[#0F1117] placeholder:text-[#0F1117]/35 transition-colors focus:border-[#0F1117] focus:outline-none sm:text-[15px]"
                     />
                   </div>
 
                   <div>
                     <label
                       htmlFor="direct-phone"
-                      className="mb-2 block text-[13.5px] font-medium text-[#0D0D0D]/80"
+                      className="mb-2 block text-[13.5px] font-medium text-[#0F1117]/80"
                     >
                       WhatsApp com DDD *
                     </label>
@@ -279,14 +279,14 @@ export default function DirectContactSection() {
                       value={phone}
                       onChange={(e) => setPhone(formatBrPhone(e.target.value))}
                       placeholder="(31) 99999-9999"
-                      className="h-12 w-full rounded-[2px] border border-black/15 bg-[#FAFAFC] px-4 text-[16px] text-[#0D0D0D] placeholder:text-[#0D0D0D]/35 transition-colors focus:border-[#9F7625] focus:outline-none sm:text-[15px]"
+                      className="h-12 w-full rounded-[2px] border border-black/15 bg-[#FAFAFC] px-4 text-[16px] text-[#0F1117] placeholder:text-[#0F1117]/35 transition-colors focus:border-[#0F1117] focus:outline-none sm:text-[15px]"
                     />
                   </div>
 
                   <div>
                     <label
                       htmlFor="direct-email"
-                      className="mb-2 block text-[13.5px] font-medium text-[#0D0D0D]/80"
+                      className="mb-2 block text-[13.5px] font-medium text-[#0F1117]/80"
                     >
                       E-mail (opcional)
                     </label>
@@ -296,7 +296,7 @@ export default function DirectContactSection() {
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
                       placeholder="voce@empresa.com.br"
-                      className="h-12 w-full rounded-[2px] border border-black/15 bg-[#FAFAFC] px-4 text-[16px] text-[#0D0D0D] placeholder:text-[#0D0D0D]/35 transition-colors focus:border-[#9F7625] focus:outline-none sm:text-[15px]"
+                      className="h-12 w-full rounded-[2px] border border-black/15 bg-[#FAFAFC] px-4 text-[16px] text-[#0F1117] placeholder:text-[#0F1117]/35 transition-colors focus:border-[#0F1117] focus:outline-none sm:text-[15px]"
                     />
                   </div>
                 </div>
@@ -304,7 +304,7 @@ export default function DirectContactSection() {
                 <div>
                   <label
                     htmlFor="direct-message"
-                    className="mb-2 block text-[13.5px] font-medium text-[#0D0D0D]/80"
+                    className="mb-2 block text-[13.5px] font-medium text-[#0F1117]/80"
                   >
                     Descreva brevemente o que você precisa hoje
                   </label>
@@ -314,16 +314,16 @@ export default function DirectContactSection() {
                     value={message}
                     onChange={(e) => setMessage(e.target.value)}
                     placeholder="Conte em poucas linhas seu objetivo ou gargalo atual..."
-                    className="w-full rounded-[2px] border border-black/15 bg-[#FAFAFC] p-4 text-[16px] text-[#0D0D0D] placeholder:text-[#0D0D0D]/35 transition-colors focus:border-[#9F7625] focus:outline-none sm:text-[15px]"
+                    className="w-full rounded-[2px] border border-black/15 bg-[#FAFAFC] p-4 text-[16px] text-[#0F1117] placeholder:text-[#0F1117]/35 transition-colors focus:border-[#0F1117] focus:outline-none sm:text-[15px]"
                   />
                 </div>
 
                 <div className="flex flex-col items-start justify-between gap-4 pt-2 sm:flex-row sm:items-center">
-                  <p className="text-[13px] text-[#0D0D0D]/55">
+                  <p className="text-[13px] text-[#0F1117]/55">
                     Ao enviar, você concorda com nossa{' '}
                     <Link
                       href="/politica-de-privacidade"
-                      className="underline decoration-black/25 underline-offset-4 hover:text-[#0D0D0D]"
+                      className="underline decoration-black/25 underline-offset-4 hover:text-[#0F1117]"
                     >
                       Política de Privacidade
                     </Link>
@@ -332,10 +332,10 @@ export default function DirectContactSection() {
 
                   <button
                     type="submit"
-                    className="group inline-flex min-h-[46px] h-[46px] w-full shrink-0 cursor-pointer items-center justify-between gap-3 rounded-[2px] bg-[#11131E] pl-5 pr-1.5 text-[14px] font-medium text-white transition-all hover:bg-[#1a1d2d] sm:w-auto"
+                    className="group inline-flex min-h-[46px] h-[46px] w-full shrink-0 cursor-pointer items-center justify-between gap-3 rounded-[2px] bg-[#0F1117] pl-5 pr-1.5 text-[14px] font-medium text-white transition-all hover:bg-[#1B202C] sm:w-auto"
                   >
                     <span>Enviar Solicitação</span>
-                    <span className="flex h-[34px] w-[34px] items-center justify-center rounded-[1px] bg-white text-[#11131E] transition-transform duration-200 group-hover:translate-x-0.5">
+                    <span className="flex h-[34px] w-[34px] items-center justify-center rounded-[1px] bg-white text-[#0F1117] transition-transform duration-200 group-hover:translate-x-0.5">
                       →
                     </span>
                   </button>
@@ -348,8 +348,8 @@ export default function DirectContactSection() {
         {/* BOTTOM BLOCK: FAQ */}
         <div id="duvidas" className="mt-24 grid grid-cols-1 items-start gap-10 lg:mt-32 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-5">
-            <span className="inline-flex items-center gap-2 text-[13px] font-medium tracking-[-0.01em] text-[#0D0D0D]/55">
-              <span className="h-1.5 w-1.5 rounded-full bg-[#9F7625]" />
+            <span className="inline-flex items-center gap-2 text-[13px] font-medium tracking-[-0.01em] text-[#0F1117]/55">
+              <span className="h-1.5 w-1.5 rounded-none bg-[#9F7625]" />
               Perguntas Frequentes
             </span>
 
@@ -377,16 +377,16 @@ export default function DirectContactSection() {
                     className="group flex min-h-[44px] w-full cursor-pointer items-center justify-between gap-6 text-left"
                   >
                     <div className="flex items-baseline gap-4">
-                      <span className="font-[var(--font-display)] text-[13px] font-medium text-[#8A641B]">
+                      <span className="font-[var(--font-display)] tabular-nums text-[13px] font-medium text-[#8A641B]">
                         0{idx + 1}
                       </span>
-                      <span className="font-[var(--font-display)] text-[17px] font-medium leading-[1.35] text-[#0D0D0D] transition-colors group-hover:text-[#0D0D0D]/75 sm:text-[18.5px]">
+                      <span className="font-[var(--font-display)] text-[17px] font-medium leading-[1.35] text-[#0F1117] transition-colors group-hover:text-[#0F1117]/75 sm:text-[18.5px]">
                         {item.q}
                       </span>
                     </div>
 
                     <span
-                      className={`text-[20px] font-light leading-none text-[#0D0D0D]/60 transition-transform duration-200 ${isOpen ? 'rotate-45 text-[#9F7625]' : 'group-hover:text-[#0D0D0D]'
+                      className={`text-[20px] font-light leading-none text-[#0F1117]/60 transition-transform duration-200 ${isOpen ? 'rotate-45 text-[#9F7625]' : 'group-hover:text-[#0F1117]'
                         }`}
                     >
                       +

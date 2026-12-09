@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from 'next'
-import { Inter, Plus_Jakarta_Sans } from 'next/font/google'
+import { Manrope, DM_Sans, Space_Grotesk, Plus_Jakarta_Sans } from 'next/font/google'
 import Providers from './providers'
 import './tailwind.css'
 import './globals.scss'
@@ -8,22 +8,36 @@ import CustomCursor from '../components/CustomCursor'
 import StructuredData from '../components/StructuredData'
 import { SITE_URL, SEO_CONFIG } from '@/lib/seo'
 
-const fontDisplay = Inter({
+const fontDisplay = Manrope({
   subsets: ['latin'],
-  weight: ['300', '400', '500', '600', '700', '800'],
+  weight: ['400', '500', '600', '700', '800'],
   variable: '--font-display',
   display: 'swap',
 })
 
-const fontSans = Plus_Jakarta_Sans({
+const fontSans = DM_Sans({
   subsets: ['latin'],
   weight: ['400', '500', '600', '700'],
   variable: '--font-sans',
   display: 'swap',
 })
 
+const fontLogo = Space_Grotesk({
+  subsets: ['latin'],
+  weight: ['700'],
+  variable: '--font-logo',
+  display: 'swap',
+})
+
+const fontLogoSub = Plus_Jakarta_Sans({
+  subsets: ['latin'],
+  weight: ['600'],
+  variable: '--font-logo-sub',
+  display: 'swap',
+})
+
 export const viewport: Viewport = {
-  themeColor: '#0a0a0c',
+  themeColor: '#090A0D',
   width: 'device-width',
   initialScale: 1,
   maximumScale: 5,
@@ -89,6 +103,7 @@ export const metadata: Metadata = {
   icons: {
     icon: [
       { url: '/icon.svg', type: 'image/svg+xml' },
+      { url: '/favicon-32x32.png', sizes: '32x32', type: 'image/png' },
       { url: '/favicon.ico', sizes: 'any' },
     ],
     shortcut: '/favicon.ico',
@@ -102,7 +117,7 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="pt-BR" suppressHydrationWarning className={`${fontDisplay.variable} ${fontSans.variable}`}>
+    <html lang="pt-BR" suppressHydrationWarning className={`${fontDisplay.variable} ${fontSans.variable} ${fontLogo.variable} ${fontLogoSub.variable}`}>
       <head>
         <StructuredData />
       </head>

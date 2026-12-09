@@ -17,7 +17,7 @@ html {
 body {
   background: vars.$bg;
   color: vars.$text-primary;
-  font-family: var(--font-sans), var(--font-display), 'Inter', 'Helvetica Neue', Arial, sans-serif;
+  font-family: var(--font-sans), 'DM Sans', 'Helvetica Neue', Arial, sans-serif;
   font-weight: 450;
   letter-spacing: -0.012em;
   overflow-x: clip;
@@ -39,34 +39,74 @@ section {
   --step-3: clamp(2rem, 1.5rem + 1.8vw, 3.25rem);
   --step-4: clamp(2.7rem, 1.9rem + 3vw, 5.2rem);
 
-  /* Sober Monochrome, Brushed Silver & Subtle Warm Copper/Bronze Accents */
+  /* Lexon Digital — Paleta P2 (Galeria & Cobalto Preciso) + Opção B */
+  --color-bg-light: #F7F8FA;
+  --color-bg-dark: #090A0D;
+  --color-text-light: #0F1117;
+  --color-text-dark: #F7F8FA;
+  --color-text-muted-light: #4B5563;
+  --color-text-muted-dark: #9CA3AF;
+  --color-border-light: #D7DCE6;
+  --color-border-dark: #222736;
+
+  --color-surface-card-light: #FFFFFF;
+  --color-surface-light: #E4E7EE;
+  --color-surface-dark: #14171F;
+  --color-surface-tint-dark: #1B202C;
+
+  --color-cta-light: #1D4ED8;
+  --color-cta-light-hover: #1E40AF;
+  --color-cta-light-ink: #FFFFFF;
+
+  --color-cta-dark: #5B92FF;
+  --color-cta-dark-hover: #7AA7FF;
+  --color-cta-dark-ink: #090A0D;
+
+  --color-success-light: #146C43;
+  --color-success-dark: #4EBA87;
+  --color-error-light: #B42318;
+  --color-error-dark: #F06A6A;
+
+  --font-heading: var(--font-display), 'Manrope', system-ui, -apple-system, sans-serif;
+  --font-body: var(--font-sans), 'DM Sans', system-ui, -apple-system, sans-serif;
+
+  --radius-btn: 8px;
+  --radius-input: 8px;
+  --radius-card: 14px;
+  --radius-badge: 999px;
+
+  /* Sober Monochrome, Brushed Silver & Subtle Cobalt Accents */
   --color-silver:       #d4d4dc;
   --color-silver-light: #ededf2;
   --color-silver-muted: #8e8e98;
-  --color-bronze:       #a68e74;
-  --color-bronze-soft:  rgba(166, 142, 116, 0.14);
+  --color-bronze:       #8e8e98;
+  --color-bronze-soft:  rgba(142, 142, 152, 0.14);
 
-  /* Legacy alias mapped to brushed platinum/warm-silver so nothing looks yellow */
+  /* Legacy alias mapped to brushed platinum/warm-silver */
   --color-gold:         #b8ada0;
   --color-gold-light:   #dcd6ce;
   --color-gold-soft:    rgba(184, 173, 160, 0.12);
 
-  --color-ink:          #0b0b0d;
-  --color-dark:         #050507;
-  --color-dark-elev:    #101014;
+  --color-ink:          #0F1117;
+  --color-dark:         #090A0D;
+  --color-dark-elev:    #14171F;
   --color-surface:      #ffffff;
-  --color-surface-alt:  #f4f4f6;
-  --color-muted:        rgba(11, 11, 13, 0.56);
-  --color-border:       rgba(11, 11, 13, 0.1);
+  --color-surface-alt:  #F7F8FA;
+  --color-muted:        #4B5563;
+  --color-border:       #D7DCE6;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
 }
 
 h1, h2, h3, h4, h5, h6 {
-  font-family: var(--font-display), 'Inter', 'Helvetica Neue', Arial, sans-serif;
+  font-family: var(--font-display), 'Manrope', 'Helvetica Neue', Arial, sans-serif;
   text-wrap: balance;
 }
 
 p {
-  font-family: var(--font-sans), 'Inter', sans-serif;
+  font-family: var(--font-sans), 'DM Sans', sans-serif;
   text-wrap: pretty;
 }
 

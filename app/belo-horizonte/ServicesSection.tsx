@@ -185,7 +185,7 @@ export default function ServicesSection() {
   return (
     <div
       id="servicos"
-      className="relative w-full overflow-hidden border-b border-black/[0.06] bg-[#F5F5F7] pt-16 pb-16 text-[#0D0D0D] lg:pt-24 lg:pb-24"
+      className="relative w-full overflow-hidden border-b border-black/[0.06] bg-[#F7F8FA] pt-16 pb-16 text-[#0F1117] lg:pt-24 lg:pb-24"
     >
       {/* 3D Isometric Cube Wireframe Backdrop */}
       <IsometricBackdrop variant="light" motif="monolith-beams" position="top-right" />
@@ -195,7 +195,7 @@ export default function ServicesSection() {
         <div className="max-w-[780px] overflow-clip">
           <h2
             ref={headingRef}
-            className="font-[var(--font-display)] text-[25px] font-medium leading-[1.15] tracking-[-0.03em] text-[#0D0D0D] sm:text-[32px] lg:text-[38px]"
+            className="font-[var(--font-display)] text-[25px] font-medium leading-[1.15] tracking-[-0.03em] text-[#0F1117] sm:text-[32px] lg:text-[38px]"
           >
             <span
               ref={line1Ref}
@@ -272,10 +272,10 @@ export default function ServicesSection() {
                             subject: item.title,
                           })
                         }
-                        className="group inline-flex min-h-[44px] h-[44px] cursor-pointer items-center gap-2.5 rounded-[2px] bg-white pl-4 pr-1.5 text-[13px] font-medium text-[#11131E] transition-all hover:bg-[#EFEFF2]"
+                        className="group inline-flex min-h-[44px] h-[44px] cursor-pointer items-center gap-2.5 rounded-[2px] bg-[#F7F8FA] pl-4 pr-1.5 text-[13px] font-medium text-[#090A0D] transition-all hover:bg-white"
                       >
                         <span>Quero Essa Solução</span>
-                        <span className="flex h-[32px] w-[32px] items-center justify-center rounded-[1px] bg-[#11131E] text-white transition-transform duration-200 group-hover:translate-x-0.5">
+                        <span className="flex h-[32px] w-[32px] items-center justify-center rounded-[1px] bg-[#090A0D] text-white transition-transform duration-200 group-hover:translate-x-0.5">
                           →
                         </span>
                       </button>
@@ -332,10 +332,10 @@ export default function ServicesSection() {
               subject: 'Ajuda para escolher a solução ideal',
             })
           }
-          className="group inline-flex min-h-[44px] h-[44px] cursor-pointer items-center gap-3 rounded-[2px] bg-[#11131E] pl-5 pr-1.5 text-[13px] font-medium tracking-[-0.01em] text-white transition-all hover:bg-[#1a1d2d]"
+          className="group inline-flex min-h-[44px] h-[44px] cursor-pointer items-center gap-3 rounded-[2px] bg-[#0F1117] pl-5 pr-1.5 text-[13px] font-medium tracking-[-0.01em] text-white transition-all hover:bg-[#1B202C]"
         >
           <span>Fazer Diagnóstico Gratuito em 1 Minuto</span>
-          <span className="flex h-[32px] w-[32px] items-center justify-center rounded-[1px] bg-white text-[#11131E] transition-transform duration-200 group-hover:translate-x-0.5">
+          <span className="flex h-[32px] w-[32px] items-center justify-center rounded-[1px] bg-white text-[#0F1117] transition-transform duration-200 group-hover:translate-x-0.5">
             <svg width="12" height="12" viewBox="0 0 16 16" fill="none" className="h-3 w-3">
               <path
                 d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12"

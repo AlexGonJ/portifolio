@@ -87,7 +87,7 @@ export default function PricingSection() {
   return (
     <div
       id="planos"
-      className="relative w-full overflow-hidden border-t border-black/[0.06] bg-[#F5F5F7] pt-16 pb-20 font-[var(--font-sans)] text-[#0D0D0D] lg:pt-24 lg:pb-28"
+      className="relative w-full overflow-hidden border-t border-black/[0.06] bg-[#F7F8FA] pt-16 pb-20 font-[var(--font-sans)] text-[#0F1117] lg:pt-24 lg:pb-28"
     >
       <IsometricBackdrop variant="light" motif="contour-ribbons" position="top-right" />
       <div className="relative z-10 mx-auto w-full max-w-[1440px] px-5 sm:px-10 lg:px-14">
@@ -96,7 +96,7 @@ export default function PricingSection() {
           primaryText="Escolha a Frente Ideal para o"
           secondaryText="Próximo Passo da Sua Empresa."
           secondaryClassName="font-normal text-[#9F7625]"
-          className="max-w-[820px] font-[var(--font-display)] text-[30px] font-medium leading-[1.12] tracking-[-0.035em] text-[#0D0D0D] sm:text-[40px] lg:text-[48px]"
+          className="max-w-[820px] font-[var(--font-display)] text-[30px] font-medium leading-[1.12] tracking-[-0.035em] text-[#0F1117] sm:text-[40px] lg:text-[48px]"
         />
 
         {/* 3-Column Clean Typographic Value Ladder Grid */}
@@ -122,7 +122,7 @@ export default function PricingSection() {
               >
                 <div>
                   <span
-                    className={`font-[var(--font-display)] text-[13px] font-medium ${
+                    className={`font-[var(--font-display)] tabular-nums text-[13px] font-medium ${
                       dark ? 'text-[#D4A243]' : 'text-[#8A641B]'
                     }`}
                   >
@@ -180,14 +180,14 @@ export default function PricingSection() {
                     }
                     className={`group mt-3.5 flex h-[48px] w-full cursor-pointer items-center justify-between rounded-[2px] pl-4 pr-1.5 text-[14.5px] font-medium transition-colors ${
                       dark
-                        ? 'bg-white text-[#11131E] hover:bg-[#EFEFF2]'
-                        : 'bg-[#11131E] text-white hover:bg-[#1a1d2d]'
+                        ? 'bg-[#F7F8FA] text-[#090A0D] hover:bg-white'
+                        : 'bg-[#0F1117] text-white hover:bg-[#1B202C]'
                     }`}
                   >
                     <span>{tier.ctaLabel}</span>
                     <span
                       className={`flex h-[36px] w-[36px] items-center justify-center rounded-[1px] transition-transform duration-200 group-hover:translate-x-0.5 ${
-                        dark ? 'bg-[#11131E] text-white' : 'bg-white text-[#11131E]'
+                        dark ? 'bg-[#090A0D] text-white' : 'bg-white text-[#0F1117]'
                       }`}
                     >
                       <svg width="13" height="13" viewBox="0 0 16 16" fill="none">
