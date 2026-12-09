@@ -189,7 +189,7 @@ export default function DesenvolvimentoPage() {
                   <Link href="/diamantina" className={styles.cta} style={{ display: 'inline-flex' }}>
                     Software & Sites em Diamantina
                   </Link>
-                  <Link href="/belo-horizonte" className={styles.cta} style={{ display: 'inline-flex', backgroundColor: '#333' }}>
+                  <Link href="/" className={styles.cta} style={{ display: 'inline-flex', backgroundColor: '#333' }}>
                     Software & Sistemas em BH
                   </Link>
                 </div>

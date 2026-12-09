@@ -248,7 +248,7 @@ export default function SideMenu({ isOpen, onClose, customLinks }: SideMenuProps
               {/* Minimal Footer */}
               <motion.div className={styles.footerRow} variants={itemVariants}>
                 <p></p>
-                <p>Alex Design</p>
+                <p>Lexon Digital</p>
               </motion.div>
             </motion.div>
           </motion.div>

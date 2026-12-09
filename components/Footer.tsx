@@ -236,7 +236,7 @@ export default function Footer() {
             <Link href="/work">{t.nav.projects}</Link>
             <Link href="/servicos/desenvolvimento">Software & Sistemas</Link>
             <Link href="/diamantina">Diamantina - MG</Link>
-            <Link href="/belo-horizonte">Belo Horizonte - MG</Link>
+            <Link href="/">Belo Horizonte - MG</Link>
             <Link href="/sobre">{t.nav.about}</Link>
             <a href="#contato">{t.nav.contact}</a>
             <Link href="/politica-de-privacidade">{t.footer.privacyPolicy}</Link>

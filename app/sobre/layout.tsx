@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Sobre a Lexon Digital • Engenharia de Software, Sites, TI & Informática',
+  title: 'Sobre a Lexon: Software, Sites e IA',
   description:
     'Conheça a Lexon Digital: empresa especializada em desenvolvimento de software sob medida, criação de sites profissionais, suporte de TI e soluções em informática corporativa em Belo Horizonte, Diamantina e todo o Brasil.',
   keywords: [

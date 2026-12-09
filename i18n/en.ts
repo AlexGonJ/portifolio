@@ -64,8 +64,8 @@ export const en = {
         description:
           'Complete online scheduling platform for clinics, salons and independent professionals. Reduce no-shows and organize your agenda.',
         details: ['Automatic reminders (WhatsApp)', 'Team and schedule management', 'Advance payment'],
-        link: 'https://lexonagendamento.vercel.app/',
-        isExternal: true
+        link: '/#servicos',
+        isExternal: false
       },
       {
         title: 'Automations & Smart Chatbots',

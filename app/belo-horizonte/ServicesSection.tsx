@@ -1,163 +1,341 @@
 'use client'
 
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
+import gsap from 'gsap'
+import IsometricBackdrop from './IsometricBackdrop'
+import { useDiagnosticModal, type DiagnosticPillar } from './DiagnosticModalContext'
 
-const SERVICES = [
+interface ServiceItem {
+  id: number
+  num: string
+  pillarBadge: string
+  title: string
+  summary: string
+  highlights: string[]
+  pillar: DiagnosticPillar
+  detailHref?: string
+  detailLabel?: string
+  leftImg: string
+  rightImg: string
+}
+
+const SERVICES: ServiceItem[] = [
   {
     id: 0,
     num: '01',
-    title: 'Fábrica de Software Sob Medida',
-    href: '/work',
-    leftImg: '/belo-horizonte/service-01-left.webp',
-    rightImg: '/belo-horizonte/service-01-right.webp',
-  },
-  {
-    id: 1,
-    num: '02',
-    title: 'Desenvolvimento de Sistemas & ERP',
-    href: '/work/localiza-multas',
-    leftImg: '/belo-horizonte/service-02-left.webp',
-    rightImg: '/belo-horizonte/service-02-right.webp',
-  },
-  {
-    id: 2,
-    num: '03',
-    title: 'Criação de Sites de Alta Conversão',
-    href: '/work',
+    pillarBadge: 'Pilar 01 • Presença & Aquisição de Clientes',
+    title: 'Sites Profissionais & Landing Pages',
+    summary:
+      'Para empresas que precisam aparecer no topo do Google, passar credibilidade imediata e transformar visitas de anúncios ou buscas em clientes.',
+    highlights: ['Rápido no celular (PageSpeed 95+)', 'Estrutura de SEO para o Google', 'Focado em gerar leads no WhatsApp'],
+    pillar: 'sites',
+    detailHref: '/servicos/desenvolvimento',
+    detailLabel: 'Ver detalhes técnicos',
     leftImg: '/belo-horizonte/service-03-left.webp',
     rightImg: '/belo-horizonte/service-03-right.webp',
   },
   {
+    id: 1,
+    num: '02',
+    pillarBadge: 'Pilar 01 • Vendas Online 24h',
+    title: 'E-commerce & Catálogos de Venda',
+    summary:
+      'Para lojas e distribuidoras que querem vender 24h por dia com controle automático de estoque, cálculo de frete, PIX/cartão e experiência de compra fluida.',
+    highlights: ['Checkout rápido no celular', 'Integração de frete e pagamentos', 'Painel simples para sua equipe'],
+    pillar: 'sites',
+    detailHref: '/work/vitrine-masculina',
+    detailLabel: 'Ver loja em funcionamento',
+    leftImg: '/belo-horizonte/service-05-left.webp',
+    rightImg: '/belo-horizonte/service-05-right.webp',
+  },
+  {
+    id: 2,
+    num: '03',
+    pillarBadge: 'Pilar 02 • Automação de Atendimento & Agenda',
+    title: 'IA no WhatsApp & Lexon Agendamento',
+    summary:
+      'Atendimento imediato 24h para qualificar leads no WhatsApp somado ao nosso sistema próprio de agendamento online com lembretes automáticos que reduzem faltas.',
+    highlights: ['Responde clientes em segundos', 'Autoagendamento 24h pelo celular', 'Lembretes automáticos anti-falta'],
+    pillar: 'ia-saas',
+    detailHref: '/servicos/chatbots',
+    detailLabel: 'Como funciona a automação',
+    leftImg: '/belo-horizonte/service-01-left.webp',
+    rightImg: '/belo-horizonte/service-01-right.webp',
+  },
+  {
     id: 3,
     num: '04',
-    title: 'Integração de APIs & SEFAZ/MG',
-    href: '/servicos/sistema-fiscal',
+    pillarBadge: 'Pilar 02 • Solução Pronta Fiscal (SEFAZ)',
+    title: 'Lexon Emissor Fiscal (NF-e & NFS-e)',
+    summary:
+      'Sistema direto ao ponto para emitir notas fiscais de produto ou serviço em segundos, importar XML de fornecedores e manter tudo salvo em nuvem sem complicação.',
+    highlights: ['NF-e, NFS-e e NFC-e descomplicadas', 'Importação automática de XML', 'Implantação guiada com suporte'],
+    pillar: 'ia-saas',
+    detailHref: '/servicos/sistema-fiscal',
+    detailLabel: 'Conhecer o Emissor Fiscal',
     leftImg: '/belo-horizonte/service-04-left.webp',
     rightImg: '/belo-horizonte/service-04-right.webp',
   },
   {
     id: 4,
     num: '05',
-    title: 'Implantação de E-commerce & Plataformas',
-    href: '/work/vitrine-masculina',
-    leftImg: '/belo-horizonte/service-05-left.webp',
-    rightImg: '/belo-horizonte/service-05-right.webp',
+    pillarBadge: 'Pilar 03 • Engenharia & Operação Própria',
+    title: 'Sistemas Sob Medida (CRM, ERP & APIs)',
+    summary:
+      'Quando planilhas e softwares engessados travam sua empresa, construímos o sistema web exato da sua operação. De ERP a Aplicativos Web. Conte com a Lexon!',
+    highlights: ['Desenhado para sua regra de negócio', 'Integração entre setores e APIs', 'Código escalável e seguro em nuvem'],
+    pillar: 'sistemas',
+    detailHref: '/work/localiza-multas',
+    detailLabel: 'Ver case de ERP próprio',
+    leftImg: '/belo-horizonte/service-02-left.webp',
+    rightImg: '/belo-horizonte/service-02-right.webp',
+  },
+  {
+    id: 5,
+    num: '06',
+    pillarBadge: 'Pilar 04 • Marketing & Branding',
+    title: 'Marketing, Branding & Tráfego Pago',
+    summary:
+      'Logo e identidade visual, placas, fachadas, banners e anúncios no Google e Meta — tudo no mesmo lugar para sua marca ser vista e lembrada na cidade.',
+    highlights: ['Logo e identidade visual', 'Placas, fachadas e banners', 'Tráfego pago no Google e Meta'],
+    pillar: 'marketing',
+    detailHref: '/servicos/marketing-imagem',
+    detailLabel: 'Ver trabalhos de marca',
+    leftImg: '/projects/PlacaAline.webp',
+    rightImg: '/projects/cartao_real_frente.webp',
   },
 ]
 
 export default function ServicesSection() {
-  const [activeIdx, setActiveIdx] = useState(0) // Default: 01 Fábrica de Software Sob Medida
+  const [activeIdx, setActiveIdx] = useState(0)
+  const { openDiagnostic } = useDiagnosticModal()
+  const headingRef = useRef<HTMLHeadingElement>(null)
+  const line1Ref = useRef<HTMLSpanElement>(null)
+  const line2Ref = useRef<HTMLSpanElement>(null)
+
+  useEffect(() => {
+    const prefersReduced =
+      typeof window !== 'undefined' &&
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    if (prefersReduced) return
+
+    let ctx: gsap.Context | undefined
+
+      ; (async () => {
+        const { ScrollTrigger } = await import('gsap/ScrollTrigger')
+        gsap.registerPlugin(ScrollTrigger)
+
+        ctx = gsap.context(() => {
+          if (line1Ref.current && line2Ref.current) {
+            const tl = gsap.timeline({
+              scrollTrigger: {
+                trigger: line1Ref.current,
+                start: 'top 85%',
+                toggleActions: 'play none none reverse',
+              },
+            })
+
+            tl.fromTo(
+              line1Ref.current,
+              {
+                opacity: 0,
+                x: -80,
+                y: -8,
+                scale: 0.94,
+                filter: 'blur(20px)',
+              },
+              {
+                opacity: 1,
+                x: 0,
+                y: 0,
+                scale: 1,
+                filter: 'blur(0px)',
+                duration: 1.4,
+                ease: 'power3.out',
+              }
+            ).fromTo(
+              line2Ref.current,
+              {
+                opacity: 0,
+                x: 80,
+                y: 8,
+                scale: 0.94,
+                filter: 'blur(20px)',
+              },
+              {
+                opacity: 1,
+                x: 0,
+                y: 0,
+                scale: 1,
+                filter: 'blur(0px)',
+                duration: 1.4,
+                ease: 'power3.out',
+              },
+              '-=0.95'
+            )
+          }
+        }, headingRef)
+      })()
+
+    return () => ctx?.revert()
+  }, [])
 
   return (
-    <div id="servicos" className="relative w-full overflow-hidden bg-black pt-14 text-white lg:pt-24">
-      {/* Subtle diagonal studio sheen */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 opacity-25"
-        style={{
-          background:
-            'linear-gradient(125deg, rgba(255,255,255,0.08) 0%, transparent 42%, rgba(180,150,115,0.08) 100%)',
-        }}
-      />
+    <div
+      id="servicos"
+      className="relative w-full overflow-hidden border-b border-black/[0.06] bg-[#F5F5F7] pt-16 pb-16 text-[#0D0D0D] lg:pt-24 lg:pb-24"
+    >
+      {/* 3D Isometric Cube Wireframe Backdrop */}
+      <IsometricBackdrop variant="light" motif="monolith-beams" position="top-right" />
 
-      {/* Top Row: Left Eyebrow + Right Section Title */}
+      {/* Section Heading */}
       <div className="relative z-10 mx-auto w-full max-w-[1440px] px-6 sm:px-10 lg:px-14">
-        <div className="grid grid-cols-1 items-start gap-6 lg:grid-cols-12">
-          <div className="lg:col-span-7">
-            <span className="inline-flex items-center gap-1.5 text-[11px] font-normal tracking-[-0.01em] text-white/60 lg:text-[12px]">
-              <span className="h-1 w-1 rounded-full bg-white/60" />O Que Fazemos
+        <div className="max-w-[780px] overflow-clip">
+          <h2
+            ref={headingRef}
+            className="font-[var(--font-display)] text-[25px] font-medium leading-[1.15] tracking-[-0.03em] text-[#0D0D0D] sm:text-[32px] lg:text-[38px]"
+          >
+            <span
+              ref={line1Ref}
+              className="block will-change-[transform,opacity,filter]"
+            >
+              Soluções Claras para{' '}
+              <span className="font-medium text-[#9F7625]">Vender Mais,</span>
             </span>
-          </div>
-
-          <div className="lg:col-span-5">
-            <h2 className="text-[22px] font-medium leading-[1.16] tracking-[-0.03em] text-white sm:text-[28px] lg:text-[34px]">
-              Serviços Integrados
-              <br />
-              Projetados para Impulsionar
-              <br />
-              Sua Empresa em BH.
-            </h2>
-          </div>
+            <span
+              ref={line2Ref}
+              className="block will-change-[transform,opacity,filter]"
+            >
+              Atender Rápido e Organizar a Casa.
+            </span>
+          </h2>
         </div>
       </div>
 
-      {/* Interactive Centered Services Stack with Full-Width Active White Bar & Floating Cards */}
-      <div className="relative z-10 mt-14 flex flex-col items-center lg:mt-20">
+      {/* Interactive Services Stack with Full-Width Inverted Dark Slate Row & Floating Previews */}
+      <div className="relative z-10 mt-12 flex flex-col items-center lg:mt-18">
         {SERVICES.map((item, idx) => {
           const isActive = activeIdx === idx
           return (
-            <Link
+            <div
               key={item.id}
-              href={item.href}
               onMouseEnter={() => setActiveIdx(idx)}
-              className={`relative flex w-full cursor-pointer items-center justify-center transition-all duration-300 ${
-                isActive
-                  ? 'my-2 bg-white py-3.5 text-[#09090B] shadow-[0_0_50px_rgba(255,255,255,0.12)] lg:my-3 lg:py-4'
-                  : 'py-2 text-white/40 hover:text-white/75 lg:py-2.5'
-              }`}
+              onClick={() => setActiveIdx(idx)}
+              className={`relative flex w-full flex-col items-center justify-center transition-all duration-300 ${isActive
+                ? 'my-2.5 bg-[#11131E] px-6 py-6 text-white shadow-[0_24px_60px_rgba(17,19,30,0.22)] lg:my-3 lg:py-8'
+                : 'cursor-pointer border-b border-black/[0.08] px-6 py-3.5 text-[#0D0D0D]/45 hover:text-[#0D0D0D] lg:py-4'
+                }`}
             >
-              {/* Left Floating Preview Card (visible on active row) */}
+              {/* Left Floating Preview Card (Desktop) */}
               {isActive && (
-                <div className="pointer-events-none absolute left-4 top-1/2 z-20 hidden h-[115px] w-[175px] -translate-y-1/2 overflow-hidden rounded-[2px] bg-white shadow-2xl ring-1 ring-black/10 md:block lg:left-14 lg:h-[148px] lg:w-[228px] xl:h-[164px] xl:w-[256px]">
+                <div className="pointer-events-none absolute left-6 top-1/2 z-20 hidden h-[136px] w-[200px] -translate-y-1/2 overflow-hidden rounded-[4px] bg-[#181B28] shadow-2xl ring-1 ring-white/15 xl:left-12 xl:block 2xl:h-[156px] 2xl:w-[238px]">
                   <Image
                     key={item.leftImg}
                     src={item.leftImg}
-                    alt={`${item.title} — Mockup Esquerdo`}
+                    alt={`${item.title} — Visual`}
                     fill
-                    unoptimized
-                    sizes="(max-width: 1024px) 228px, 256px"
+                    sizes="240px"
                     priority
-                    className="object-cover transition-opacity duration-200"
+                    className="object-cover"
                   />
                 </div>
               )}
 
-              {/* Centered Service Title */}
-              <div className="relative z-10 flex items-start justify-center px-4 text-center">
-                {!isActive && (
-                  <span className="mr-2 mt-1 text-[10px] font-normal tracking-tight text-white/35 lg:text-[11px]">
-                    {item.num}
-                  </span>
+              {/* Center Content */}
+              <div className="relative z-10 mx-auto flex w-full max-w-[760px] flex-col items-center text-center">
+                {isActive ? (
+                  <>
+                    <span className="text-[12px] font-semibold uppercase tracking-[0.07em] text-[#D4A243]">
+                      {item.pillarBadge}
+                    </span>
+
+                    <h3 className="mt-1.5 font-[var(--font-display)] text-[24px] font-medium leading-[1.15] tracking-[-0.03em] text-white sm:text-[32px] lg:text-[38px]">
+                      {item.title}
+                    </h3>
+
+                    <p className="mt-3 max-w-[600px] text-[15px] font-normal leading-[1.6] text-white/75 sm:text-[15.5px]">
+                      {item.summary}
+                    </p>
+
+                    {/* Clean Action Routing Buttons */}
+                    <div
+                      className="mt-5 flex flex-wrap items-center justify-center gap-3"
+                      onClick={(e) => e.stopPropagation()}
+                    >
+                      <button
+                        type="button"
+                        onClick={() =>
+                          openDiagnostic({
+                            pillar: item.pillar,
+                            subject: item.title,
+                          })
+                        }
+                        className="group inline-flex min-h-[44px] h-[44px] cursor-pointer items-center gap-2.5 rounded-[2px] bg-white pl-4 pr-1.5 text-[13px] font-medium text-[#11131E] transition-all hover:bg-[#EFEFF2]"
+                      >
+                        <span>Quero Essa Solução</span>
+                        <span className="flex h-[32px] w-[32px] items-center justify-center rounded-[1px] bg-[#11131E] text-white transition-transform duration-200 group-hover:translate-x-0.5">
+                          →
+                        </span>
+                      </button>
+
+                      {item.detailHref && (
+                        <Link
+                          href={item.detailHref}
+                          className="inline-flex min-h-[44px] h-[44px] items-center gap-1.5 rounded-[2px] border border-white/20 px-4 text-[13px] font-medium text-white transition-colors hover:bg-white/10"
+                        >
+                          <span>{item.detailLabel || 'Saber mais'}</span>
+                          <span aria-hidden="true">↗</span>
+                        </Link>
+                      )}
+                    </div>
+                  </>
+                ) : (
+                  <div className="flex items-center justify-center gap-2.5">
+                    <span className="text-[12.5px] font-medium tracking-tight text-[#8A641B]">
+                      {item.num}
+                    </span>
+                    <span className="font-[var(--font-display)] text-[21px] font-normal leading-[1.15] tracking-[-0.025em] sm:text-[29px] lg:text-[35px]">
+                      {item.title}
+                    </span>
+                  </div>
                 )}
-                <span
-                  className={`text-[22px] leading-[1.15] tracking-[-0.03em] sm:text-[32px] lg:text-[40px] ${
-                    isActive ? 'font-medium text-[#09090B]' : 'font-normal'
-                  }`}
-                >
-                  {item.title}
-                </span>
               </div>
 
-              {/* Right Floating Preview Card (visible on active row) */}
+              {/* Right Floating Preview Card (Desktop) */}
               {isActive && (
-                <div className="pointer-events-none absolute right-4 top-1/2 z-20 hidden h-[115px] w-[175px] -translate-y-1/2 overflow-hidden rounded-[2px] bg-zinc-900 shadow-2xl ring-1 ring-white/10 md:block lg:right-14 lg:h-[148px] lg:w-[228px] xl:h-[164px] xl:w-[256px]">
+                <div className="pointer-events-none absolute right-6 top-1/2 z-20 hidden h-[136px] w-[200px] -translate-y-1/2 overflow-hidden rounded-[4px] bg-[#181B28] shadow-2xl ring-1 ring-white/15 xl:right-12 xl:block 2xl:h-[156px] 2xl:w-[238px]">
                   <Image
                     key={item.rightImg}
                     src={item.rightImg}
-                    alt={`${item.title} — Mockup Direito`}
+                    alt={`${item.title} — Detalhe`}
                     fill
-                    unoptimized
-                    sizes="(max-width: 1024px) 228px, 256px"
+                    sizes="240px"
                     priority
-                    className="object-cover transition-opacity duration-200"
+                    className="object-cover"
                   />
                 </div>
               )}
-            </Link>
+            </div>
           )
         })}
       </div>
 
-      {/* Bottom Rectangular CTA Button */}
-      <div className="relative z-10 mt-12 flex justify-center pb-10 lg:mt-16 lg:pb-14">
-        <a
-          href="/#contato"
-          className="group inline-flex h-[32px] items-center gap-3 rounded-[2px] bg-white pl-3.5 pr-1 text-[11px] font-medium tracking-[-0.01em] text-[#09090B] transition-all hover:bg-zinc-100 lg:h-[34px] lg:text-[12px]"
+      {/* Bottom Consultation Helper CTA */}
+      <div className="relative z-10 mt-12 flex flex-col items-center justify-center px-6 text-center lg:mt-16">
+        <button
+          type="button"
+          onClick={() =>
+            openDiagnostic({
+              pillar: 'geral',
+              subject: 'Ajuda para escolher a solução ideal',
+            })
+          }
+          className="group inline-flex min-h-[44px] h-[44px] cursor-pointer items-center gap-3 rounded-[2px] bg-[#11131E] pl-5 pr-1.5 text-[13px] font-medium tracking-[-0.01em] text-white transition-all hover:bg-[#1a1d2d]"
         >
-          <span>Explorar Serviços</span>
-          <span className="flex h-[24px] w-[24px] items-center justify-center rounded-[1px] bg-[#09090B] text-white transition-transform duration-200 group-hover:translate-x-0.5 lg:h-[26px] lg:w-[26px]">
+          <span>Fazer Diagnóstico Gratuito em 1 Minuto</span>
+          <span className="flex h-[32px] w-[32px] items-center justify-center rounded-[1px] bg-white text-[#11131E] transition-transform duration-200 group-hover:translate-x-0.5">
             <svg width="12" height="12" viewBox="0 0 16 16" fill="none" className="h-3 w-3">
               <path
                 d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12"
@@ -168,7 +346,7 @@ export default function ServicesSection() {
               />
             </svg>
           </span>
-        </a>
+        </button>
       </div>
     </div>
   )

@@ -7,6 +7,10 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/products',
   },
+  robots: {
+    index: false,
+    follow: false,
+  },
   openGraph: {
     title: 'Produtos Digitais e Soluções • Lexon Digital',
     description:

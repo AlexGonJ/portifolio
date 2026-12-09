@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import { SITE_URL, SEO_CONFIG } from '@/lib/seo'
 
 export const metadata: Metadata = {
-  title: 'Criação de Sites, Sistemas e Software em Diamantina - MG | Lexon Digital',
+  title: 'Criação de Sites e Sistemas em Diamantina',
   description:
     'Precisa criar site em Diamantina ou implantar um sistema para sua empresa? Desenvolvimento de software sob medida, criação de sites profissionais, sistemas, TI e informática em Diamantina - MG.',
   keywords: [

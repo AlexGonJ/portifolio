@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import { SITE_URL, SEO_CONFIG } from '@/lib/seo'
 
 export const metadata: Metadata = {
-  title: 'Desenvolvimento de Software, Implantação de Sistemas e Criação de Sites em BH | Lexon Digital',
+  title: 'Sites, IA e Sistemas em Belo Horizonte',
   description:
     'Engenharia de software sob medida, criação e implantação de sistemas web (ERP, CRM, APIs) e criação de sites profissionais em Belo Horizonte e Minas Gerais.',
   keywords: [

@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Suporte de TI & Informática para Empresas • Lexon Digital',
+  title: 'Suporte de TI e Informática para Empresas',
   description:
     'Suporte de TI empresarial, assistência em informática, manutenção preventiva e sustentação de sistemas e infraestrutura em Belo Horizonte, Diamantina e todo o Brasil.',
   keywords: [

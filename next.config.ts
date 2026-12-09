@@ -9,6 +9,20 @@ const nextConfig: NextConfig = {
   turbopack: {
     root: dirname,
   },
+  async redirects() {
+    return [
+      {
+        source: '/projetos',
+        destination: '/work',
+        permanent: true,
+      },
+      {
+        source: '/belo-horizonte',
+        destination: '/',
+        permanent: true,
+      },
+    ]
+  },
   images: {
     remotePatterns: [
       {

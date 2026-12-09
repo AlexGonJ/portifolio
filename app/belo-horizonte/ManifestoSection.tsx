@@ -1,193 +1,257 @@
 'use client'
 
 import Image from 'next/image'
+import AnimatedContent from '@/components/AnimatedContent'
+import IsometricBackdrop from './IsometricBackdrop'
+
+const CLIENT_LOGOS = [
+  {
+    name: 'USA Construtora',
+    src: '/belo-horizonte/logos/logo-usa-construtora.png',
+    w: 220,
+    h: 50,
+    imgClass: 'h-[28px] sm:h-[31px] lg:h-[33px]',
+  },
+  {
+    name: 'Localiza Multas',
+    src: '/belo-horizonte/logos/logo-localiza.png',
+    w: 160,
+    h: 56,
+    imgClass: 'h-[24px] sm:h-[26px] lg:h-[28px]',
+  },
+  {
+    name: 'Dra. Aline Gonçalves',
+    src: '/belo-horizonte/logos/logo-dra-aline.png',
+    w: 200,
+    h: 55,
+    imgClass: 'h-[31px] sm:h-[34px] lg:h-[36px]',
+  },
+  {
+    name: 'Flinkia',
+    src: '/belo-horizonte/logos/logo-flinkia.png',
+    w: 195,
+    h: 50,
+    imgClass: 'h-[22px] sm:h-[24px] lg:h-[26px]',
+  },
+  {
+    name: 'Viabike Shop',
+    src: '/belo-horizonte/logos/logo-viabike.png',
+    w: 210,
+    h: 48,
+    imgClass: 'h-[22px] sm:h-[24px] lg:h-[26px]',
+  },
+  {
+    name: 'Vitrine Masculina',
+    src: '/belo-horizonte/logos/logo-vitrine-masculina.png',
+    w: 190,
+    h: 55,
+    imgClass: 'h-[27px] sm:h-[30px] lg:h-[32px]',
+  },
+]
 
 export default function ManifestoSection() {
   return (
-    <div id="metricas" className="relative w-full bg-[#f8f9fa] text-[#09090B]">
-      <div className="mx-auto w-full max-w-[1440px] px-6 pt-10 pb-14 sm:px-10 lg:px-14 lg:pt-14 lg:pb-20">
-        {/* Top Row: Left Eyebrow + Right Indented Manifesto & 2-Column Subtext */}
-        <div className="grid grid-cols-1 items-start gap-6 lg:grid-cols-12 lg:gap-8">
-          {/* Left Label */}
-          <div className="lg:col-span-4">
-            <span className="inline-flex items-center gap-1.5 text-[11px] font-normal tracking-[-0.01em] text-[#71717A] lg:text-[12px]">
-              <span className="h-1 w-1 rounded-full bg-[#71717A]" />
-              Sobre a Lexon Digital
-            </span>
-          </div>
+    <div id="metricas" className="relative w-full overflow-x-clip font-[var(--font-sans)] text-[#0D0D0D]">
+      {/* Client Logos Band on Deep Slate-Navy Dark Canvas */}
+      <div
+        className="relative w-full overflow-hidden border-t border-white/[0.08] text-white"
+        style={{
+          background: 'linear-gradient(180deg, #050508 0%, #11131E 100%)',
+        }}
+      >
+        <IsometricBackdrop variant="dark" motif="contour-ribbons" position="bottom-right" />
+        <div className="relative z-10 mx-auto w-full max-w-[1440px] px-5 pt-14 pb-16 sm:px-10 lg:px-14 lg:pt-20 lg:pb-20">
+          <h2 className="mb-10 text-center font-[var(--font-display)] text-[19px] font-medium tracking-[-0.02em] text-white/85 sm:text-[22px] lg:mb-12 lg:text-[26px]">
+            Empresas que confiam na Lexon Digital
+          </h2>
 
-          {/* Right Statement + 2-Col Description */}
-          <div className="lg:col-span-8">
-            <h2 className="indent-10 text-[24px] font-medium leading-[1.18] tracking-[-0.03em] text-[#09090B] sm:indent-16 sm:text-[32px] lg:indent-20 lg:text-[38px]">
-              Atuamos ao lado de startups, empresas em expansão e indústrias consolidadas{' '}
-              <span className="font-normal text-[#8E8E93]">
-                para resolver desafios complexos através de engenharia de software clara, design
-                estratégico e execução focada.
-              </span>
-            </h2>
-
-            <div className="mt-8 grid max-w-[660px] grid-cols-1 gap-6 sm:grid-cols-2 lg:mt-10 lg:gap-10">
-              <p className="text-[12px] font-normal leading-[1.6] tracking-[-0.01em] text-[#71717A] lg:text-[12px]">
-                Combinamos pensamento estratégico, arquitetura em nuvem e desenvolvimento de
-                software sob medida em Belo Horizonte para criar sistemas e plataformas que
-                eliminam gargalos operacionais sem taxas de licença por usuário.
-              </p>
-              <p className="text-[12px] font-normal leading-[1.6] tracking-[-0.01em] text-[#71717A] lg:text-[12px]">
-                Atuamos com múltiplas tecnologias e arquiteturas — de desenvolvimento sob medida
-                (Next.js, Python, Node.js) às principais plataformas do mercado — selecionando a
-                solução ideal para gerar velocidade, conversão e retorno real sobre o investimento.
-              </p>
-            </div>
-          </div>
-        </div>
-
-        {/* Bottom Row: 4 Alternating Light/Dark Metric Cards */}
-        <div className="mt-14 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:mt-16 lg:grid-cols-4">
-          {/* CARD 1: Light (#EFEFF1) with 3-panel visual strip */}
-          <div className="flex flex-col justify-between overflow-hidden rounded-[2px] bg-[#EFEFF1]">
-            <div className="p-2 pb-0">
-              <div className="relative h-[86px] w-full overflow-hidden lg:h-[96px]">
+          <AnimatedContent
+            distance={24}
+            duration={1.8}
+            stagger={0.15}
+            threshold={0.15}
+            className="grid grid-cols-2 items-center justify-items-center gap-x-8 gap-y-8 sm:grid-cols-3 lg:flex lg:flex-nowrap lg:justify-between"
+          >
+            {CLIENT_LOGOS.map((logo) => (
+              <div
+                key={logo.name}
+                className="group flex select-none items-center justify-center"
+              >
                 <Image
-                  src="/belo-horizonte/metric-1-strip.webp"
-                  alt="Projetos entregues pela Lexon Digital"
-                  fill
-                  unoptimized
-                  sizes="(max-width: 768px) 100vw, 320px"
-                  className="object-cover object-center"
+                  src={logo.src}
+                  alt={logo.name}
+                  width={logo.w}
+                  height={logo.h}
+                  className={`${logo.imgClass} w-auto object-contain brightness-[0.75] opacity-90 transition-all duration-300 group-hover:brightness-100 group-hover:opacity-100`}
                 />
               </div>
-            </div>
-
-            <div className="px-5 pt-8 pb-5 lg:px-6 lg:pt-10 lg:pb-6">
-              <div className="text-[32px] font-medium leading-none tracking-[-0.035em] text-[#09090B] lg:text-[38px]">
-                120+
-              </div>
-              <p className="mt-2.5 text-[11px] font-normal leading-[1.4] tracking-[-0.01em] text-[#71717A]">
-                Projetos e plataformas web
-                <br />
-                entregues com excelência.
-              </p>
-            </div>
-          </div>
-
-          {/* CARD 2: Dark (#08080A) with iridescent ribbons & mini brand tags */}
-          <div className="relative flex flex-col justify-between overflow-hidden rounded-[2px] bg-[#08080A] text-white">
-            {/* Ribbon texture background */}
-            <div className="pointer-events-none absolute inset-0 z-0 opacity-85">
-              <Image
-                src="/belo-horizonte/hero-ribbons.webp"
-                alt=""
-                fill
-                unoptimized
-                sizes="320px"
-                className="scale-125 object-cover object-right"
-              />
-            </div>
-
-            {/* Top mini brand rows */}
-            <div className="relative z-10 flex flex-col gap-2.5 p-4 pt-5 text-[10px] font-semibold tracking-tight text-white/75 lg:p-5">
-              <div className="flex items-center justify-between gap-2">
-                <span className="inline-flex items-center gap-1">● GitHub</span>
-                <span className="inline-flex items-center gap-1 tracking-wider">▼ HELLOSIGN</span>
-                <span className="inline-flex items-center gap-1">M monzo</span>
-              </div>
-              <div className="flex items-center justify-between gap-2 opacity-80">
-                <span className="inline-flex items-center gap-1">∞ maze</span>
-                <span className="inline-flex items-center gap-1">▣ Notion</span>
-                <span className="inline-flex items-center gap-1">◉ Vercel</span>
-              </div>
-            </div>
-
-            <div className="relative z-10 px-5 pt-10 pb-5 lg:px-6 lg:pt-12 lg:pb-6">
-              <div className="text-[32px] font-medium leading-none tracking-[-0.035em] text-white lg:text-[38px]">
-                40+
-              </div>
-              <p className="mt-2.5 text-[11px] font-normal leading-[1.4] tracking-[-0.01em] text-white/65">
-                Empresas e indústrias aceleradas
-                <br />
-                em BH, MG e no Brasil.
-              </p>
-            </div>
-          </div>
-
-          {/* CARD 3: Light (#EFEFF1) with 4 monochrome portraits */}
-          <div className="flex flex-col justify-between overflow-hidden rounded-[2px] bg-[#EFEFF1]">
-            <div className="p-2 pb-0">
-              <div className="relative h-[86px] w-full overflow-hidden lg:h-[96px]">
-                <Image
-                  src="/belo-horizonte/metric-3-team.webp"
-                  alt="Squad de Engenharia Lexon Digital"
-                  fill
-                  unoptimized
-                  sizes="(max-width: 768px) 100vw, 320px"
-                  className="object-cover object-top"
-                />
-              </div>
-            </div>
-
-            <div className="px-5 pt-8 pb-5 lg:px-6 lg:pt-10 lg:pb-6">
-              <div className="text-[32px] font-medium leading-none tracking-[-0.035em] text-[#09090B] lg:text-[38px]">
-                98<span className="font-light text-[#71717A]">%</span>
-              </div>
-              <p className="mt-2.5 text-[11px] font-normal leading-[1.4] tracking-[-0.01em] text-[#71717A]">
-                Índice de retenção de clientes
-                <br />e satisfação em entregas.
-              </p>
-            </div>
-          </div>
-
-          {/* CARD 4: Dark (#08080A) with award wreaths at top */}
-          <div className="relative flex flex-col justify-between overflow-hidden rounded-[2px] bg-[#08080A] text-white">
-            {/* Subtle glossy curve */}
-            <div
-              aria-hidden="true"
-              className="pointer-events-none absolute inset-0 opacity-40"
-              style={{
-                background:
-                  'radial-gradient(circle at 85% 20%, rgba(255,255,255,0.18) 0%, transparent 55%)',
-              }}
-            />
-
-            {/* Top Laurel Wreath Badges */}
-            <div className="relative z-10 flex items-center justify-around px-4 pt-5 text-white/80">
-              {['Core Vitals', 'Top B2B', 'ISO Cloud'].map((award) => (
-                <div
-                  key={award}
-                  className="flex h-12 w-12 flex-col items-center justify-center rounded-full border border-white/20 px-1 text-center"
-                >
-                  <span className="text-[7px] font-semibold uppercase tracking-wider text-white/90">
-                    ★ ★ ★
-                  </span>
-                  <span className="mt-0.5 text-[7.5px] font-medium leading-tight text-white/75">
-                    {award}
-                  </span>
-                </div>
-              ))}
-            </div>
-
-            <div className="relative z-10 px-5 pt-10 pb-5 lg:px-6 lg:pt-12 lg:pb-6">
-              <div className="text-[32px] font-medium leading-none tracking-[-0.035em] text-white lg:text-[38px]">
-                15M<span className="font-light text-white/50">+</span>
-              </div>
-              <p className="mt-2.5 text-[11px] font-normal leading-[1.4] tracking-[-0.01em] text-white/65">
-                Em eficiência operacional e receita
-                <br />
-                gerada para nossos parceiros.
-              </p>
-            </div>
-          </div>
+            ))}
+          </AnimatedContent>
         </div>
       </div>
 
-      {/* Smooth Transition Fog (Light -> Dark) */}
+      {/* Main Manifesto & 4 Editorial Proof Cards */}
       <div
-        aria-hidden="true"
-        className="pointer-events-none h-[130px] w-full sm:h-[160px] lg:h-[190px]"
+        className="relative w-full overflow-hidden"
         style={{
-          background:
-            'linear-gradient(180deg, #f8f9fa 0%, #dcdce0 22%, #828288 50%, #232326 76%, #000000 100%)',
+          background: 'linear-gradient(180deg, #EFEFF2 0%, #F5F5F7 56%, #FAFAFA 100%)',
         }}
-      />
+      >
+        <IsometricBackdrop variant="light" motif="swiss-blueprint" position="top-right" />
+        <div className="relative z-10 mx-auto w-full max-w-[1440px] px-5 pt-16 pb-16 sm:px-10 lg:px-14 lg:pt-20 lg:pb-24">
+          <AnimatedContent
+            distance={50}
+            duration={1.35}
+            ease="power3.out"
+            threshold={0.15}
+            className="max-w-[980px]"
+          >
+            <h2 className="font-[var(--font-display)] text-[26px] font-medium leading-[1.2] tracking-[-0.03em] text-[#0D0D0D] sm:text-[34px] lg:text-[40px]">
+              Unimos posicionamento comercial e engenharia de software{' '}
+              <span className="font-normal text-[#0D0D0D]/52">
+                para que sua empresa atraia clientes melhores na internet e atenda mais rápido com{' '}
+              </span>
+              <span className="font-medium text-[#9F7625]">
+                automação e sistemas próprios.
+              </span>
+            </h2>
+          </AnimatedContent>
+
+          {/* Bottom Row: 4 Proof & Capability Cards */}
+          <AnimatedContent
+            distance={64}
+            scale={0.96}
+            duration={1.35}
+            stagger={0.14}
+            ease="power3.out"
+            threshold={0.12}
+            className="mt-14 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:mt-16 lg:grid-cols-4"
+          >
+            {/* CARD 1 */}
+            <div className="flex flex-col justify-between overflow-hidden rounded-[4px] bg-white ring-1 ring-black/[0.06]">
+              <div className="p-2.5 pb-0">
+                <div className="relative h-[96px] w-full overflow-hidden rounded-[2px] lg:h-[106px]">
+                  <Image
+                    src="/belo-horizonte/metric-1-strip.webp"
+                    alt="Projetos e sistemas entregues pela Lexon Digital"
+                    fill
+                    sizes="(max-width: 768px) 100vw, 320px"
+                    className="object-cover object-center"
+                  />
+                </div>
+              </div>
+
+              <div className="px-6 pt-8 pb-6 lg:pt-10">
+                <div className="font-[var(--font-display)] text-[36px] font-semibold leading-none tracking-[-0.035em] text-[#0D0D0D] lg:text-[42px]">
+                  60<span className="text-[#9F7625]">+</span>
+                </div>
+                <p className="mt-3 text-[14.5px] font-normal leading-[1.55] tracking-[-0.01em] text-[#0D0D0D]/68">
+                  Sites, marcas e sistemas entregues gerando resultado real.
+                </p>
+              </div>
+            </div>
+
+            {/* CARD 2 */}
+            <div className="relative flex flex-col justify-between overflow-hidden rounded-[4px] bg-[#11131E] text-white ring-1 ring-white/[0.08]">
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-0 opacity-60"
+                style={{
+                  background:
+                    'radial-gradient(circle at 85% 85%, rgba(212,162,67,0.16) 0%, transparent 58%)',
+                }}
+              />
+
+              <div className="relative z-10 flex flex-wrap gap-2 p-5 justify-center">
+                {[
+                  'Sites & E-commerce',
+                  'WhatsApp IA',
+                  'Branding',
+                  "Sistemas e Aplicativos"
+
+
+                  ,
+                ].map((tag) => (
+                  <span
+                    key={tag}
+                    className="rounded-[2px] border border-white/12 bg-white/[0.05] px-2.5 py-1 text-[12.5px] font-medium text-white/90"
+                  >
+                    {tag}
+                  </span>
+                ))}
+              </div>
+
+              <div className="relative z-10 px-6 pt-8 pb-6 lg:pt-10">
+                <div className="font-[var(--font-display)] text-[36px] font-semibold leading-none tracking-[-0.035em] text-white lg:text-[42px]">
+                  04 <span className="text-[#D4A243]">Pilares</span>
+                </div>
+                <p className="mt-3 text-[14.5px] font-normal leading-[1.55] tracking-[-0.01em] text-white/75">
+                  Vendas web, automação com IA, sistemas sob medida e marketing integrados.
+                </p>
+              </div>
+            </div>
+
+            {/* CARD 3 */}
+            <div className="flex flex-col justify-between overflow-hidden rounded-[4px] bg-white ring-1 ring-black/[0.06]">
+              <div className="p-2.5 pb-0">
+                <div className="relative h-[96px] w-full overflow-hidden rounded-[2px] lg:h-[106px]">
+                  <Image
+                    src="/belo-horizonte/metric-3-team.webp"
+                    alt="Atendimento consultivo e engenharia Lexon Digital"
+                    fill
+                    sizes="(max-width: 768px) 100vw, 320px"
+                    className="object-cover object-top"
+                  />
+                </div>
+              </div>
+
+              <div className="px-6 pt-8 pb-6 lg:pt-10">
+                <div className="font-[var(--font-display)] text-[36px] font-semibold leading-none tracking-[-0.035em] text-[#0D0D0D] lg:text-[42px]">
+                  2 a 6<span className="ml-1.5 text-[22px] font-normal text-[#8A641B]">sem.</span>
+                </div>
+                <p className="mt-3 text-[14.5px] font-normal leading-[1.55] tracking-[-0.01em] text-[#0D0D0D]/68">
+                  Prazo médio de implantação com acompanhamento direto e suporte.
+                </p>
+              </div>
+            </div>
+
+            {/* CARD 4 */}
+            <div className="relative flex flex-col justify-between overflow-hidden rounded-[4px] bg-[#11131E] text-white ring-1 ring-white/[0.08]">
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-0 opacity-60"
+                style={{
+                  background:
+                    'radial-gradient(circle at 85% 20%, rgba(212,162,67,0.16) 0%, transparent 58%)',
+                }}
+              />
+
+              <div className="relative z-10 flex flex-col gap-2 p-5">
+                {['Google PageSpeed 95+', 'Código & Domínio Próprios', 'Segurança LGPD & Cloud'].map(
+                  (badge) => (
+                    <div
+                      key={badge}
+                      className="inline-flex w-fit items-center gap-2.5 rounded-[2px] border border-white/12 bg-white/[0.05] px-3 py-1.5 text-[12.5px] font-medium text-white/90"
+                    >
+                      <span className="h-1.5 w-1.5 rounded-full bg-[#D4A243]" />
+                      <span>{badge}</span>
+                    </div>
+                  )
+                )}
+              </div>
+
+              <div className="relative z-10 px-6 pt-8 pb-6 lg:pt-10">
+                <div className="font-[var(--font-display)] text-[36px] font-semibold leading-none tracking-[-0.035em] text-white lg:text-[42px]">
+                  100<span className="font-normal text-[#D4A243]">%</span>
+                </div>
+                <p className="mt-3 text-[14.5px] font-normal leading-[1.55] tracking-[-0.01em] text-white/75">
+                  Arquitetura pensada para a sua regra de negócio — sem travas.
+                </p>
+              </div>
+            </div>
+          </AnimatedContent>
+        </div>
+      </div>
     </div>
   )
 }

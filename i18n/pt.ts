@@ -66,8 +66,8 @@ export const pt: TranslatorProps = {
         description:
           'Plataforma completa de agendamento online para clínicas, salões e profissionais autônomos. Reduza faltas e organize sua agenda.',
         details: ['Lembretes automáticos (WhatsApp)', 'Gestão de equipe e horários', 'Pagamento antecipado'],
-        link: 'https://lexonagendamento.vercel.app/',
-        isExternal: true
+        link: '/#servicos',
+        isExternal: false
       },
       {
         title: 'Automações & Chatbots Inteligentes',

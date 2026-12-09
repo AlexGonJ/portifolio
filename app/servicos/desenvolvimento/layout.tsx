@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Engenharia de Software, Implantação de Sistemas & Criação de Sites • Lexon Digital',
+  title: 'Criação de Sites e Sistemas Sob Medida',
   description:
     'Desenvolvimento de software sob medida, criação e implantação de sistemas (ERP, CRM, APIs) e criação de sites profissionais em Belo Horizonte, Diamantina e Minas Gerais.',
   keywords: [

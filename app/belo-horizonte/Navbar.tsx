@@ -4,19 +4,21 @@ import { useState, useEffect } from 'react'
 import Link from 'next/link'
 import styles from '@/styles/navbar.module.scss'
 import SideMenu from '@/components/SideMenu'
+import { useDiagnosticModal } from './DiagnosticModalContext'
 
 const bhNavLinks = [
-  { label: 'Início', href: '/belo-horizonte' },
-  { label: 'Sobre', href: '#metricas' },
-  { label: 'Serviços', href: '#servicos' },
-  { label: 'Projetos', href: '#projetos' },
-  { label: 'Planos', href: '#planos' },
-  { label: 'Contato', href: '/#contato' },
+  { label: 'Início', href: '/' },
+  { label: 'Sobre', href: '/sobre' },
+  { label: 'Soluções', href: '#servicos' },
+  { label: 'Cases Reais', href: '/work' },
+  { label: 'Diamantina - MG', href: '/diamantina' },
+  { label: 'Contato', href: '#contato-bh' },
 ]
 
 export default function BeloHorizonteNavbar() {
   const [isScrolled, setIsScrolled] = useState(false)
   const [isMenuOpen, setIsMenuOpen] = useState(false)
+  const { openDiagnostic } = useDiagnosticModal()
 
   useEffect(() => {
     const handleScroll = () => {
@@ -48,7 +50,7 @@ export default function BeloHorizonteNavbar() {
             </Link>
           </div>
 
-          {/* Center: Desktop Pill Navigation (Visível no topo, recolhe suavemente no scroll) */}
+          {/* Center: Desktop Pill Navigation */}
           <div
             className={`hidden md:flex transition-all duration-300 ${
               isScrolled
@@ -57,50 +59,55 @@ export default function BeloHorizonteNavbar() {
             }`}
           >
             <nav
-              aria-label="Navegação Principal Belo Horizonte"
+              aria-label="Navegação Principal"
               className="inline-flex items-center gap-1 rounded-full border border-white/15 bg-white/[0.06] p-1.5 backdrop-blur-xl shadow-[0_8px_32px_rgba(0,0,0,0.3)] ring-1 ring-white/10"
             >
               <Link
-                href="/belo-horizonte"
-                className="rounded-full px-4 py-1.5 text-[15px] font-medium tracking-[-0.01em] text-white transition-all duration-200 hover:bg-white/10 lg:px-5 lg:text-[16px]"
+                href="/"
+                className="rounded-full px-4 py-1.5 text-[15px] font-medium tracking-[-0.01em] text-white transition-all duration-200 hover:bg-white/10 lg:px-5 lg:text-[15.5px]"
               >
                 Início
               </Link>
               <Link
-                href="#metricas"
-                className="rounded-full px-4 py-1.5 text-[15px] font-medium tracking-[-0.01em] text-white/80 transition-all duration-200 hover:bg-white/10 hover:text-white lg:px-5 lg:text-[16px]"
-              >
-                Sobre
-              </Link>
-              <Link
                 href="#servicos"
-                className="rounded-full px-4 py-1.5 text-[15px] font-medium tracking-[-0.01em] text-white/80 transition-all duration-200 hover:bg-white/10 hover:text-white lg:px-5 lg:text-[16px]"
+                className="rounded-full px-4 py-1.5 text-[15px] font-medium tracking-[-0.01em] text-white/80 transition-all duration-200 hover:bg-white/10 hover:text-white lg:px-5 lg:text-[15.5px]"
               >
-                Serviços
+                Soluções
               </Link>
               <Link
                 href="#projetos"
-                className="rounded-full px-4 py-1.5 text-[15px] font-medium tracking-[-0.01em] text-white/80 transition-all duration-200 hover:bg-white/10 hover:text-white lg:px-5 lg:text-[16px]"
+                className="rounded-full px-4 py-1.5 text-[15px] font-medium tracking-[-0.01em] text-white/80 transition-all duration-200 hover:bg-white/10 hover:text-white lg:px-5 lg:text-[15.5px]"
               >
-                Projetos
+                Cases
               </Link>
               <Link
                 href="#planos"
-                className="rounded-full px-4 py-1.5 text-[15px] font-medium tracking-[-0.01em] text-white/80 transition-all duration-200 hover:bg-white/10 hover:text-white lg:px-5 lg:text-[16px]"
+                className="rounded-full px-4 py-1.5 text-[15px] font-medium tracking-[-0.01em] text-white/80 transition-all duration-200 hover:bg-white/10 hover:text-white lg:px-5 lg:text-[15.5px]"
               >
-                Planos
+                Como Contratar
+              </Link>
+              <Link
+                href="/sobre"
+                className="rounded-full px-4 py-1.5 text-[15px] font-medium tracking-[-0.01em] text-white/80 transition-all duration-200 hover:bg-white/10 hover:text-white lg:px-5 lg:text-[15.5px]"
+              >
+                Sobre
               </Link>
             </nav>
           </div>
 
           {/* Right Cluster: CTA Button + Hamburger Menu */}
           <div className="flex flex-1 items-center justify-end gap-3 sm:gap-5">
-            {/* CTA Button (Fora da pill) */}
-            <a
-              href="/#contato"
-              className="group inline-flex h-[34px] items-center gap-2 rounded-[2px] bg-white pl-3 pr-1 text-[11.5px] font-medium tracking-[-0.01em] text-[#09090B] transition-all hover:bg-zinc-100 sm:gap-2.5 sm:pl-3.5 sm:pr-1.5 sm:text-[12px] lg:h-[36px] lg:pl-4 lg:text-[13px]"
+            <button
+              type="button"
+              onClick={() =>
+                openDiagnostic({
+                  pillar: 'geral',
+                  subject: 'Diagnóstico Estratégico',
+                })
+              }
+              className="group inline-flex h-[34px] cursor-pointer items-center gap-2 rounded-[2px] bg-white pl-3 pr-1 text-[11.5px] font-medium tracking-[-0.01em] text-[#09090B] transition-all hover:bg-zinc-100 sm:gap-2.5 sm:pl-3.5 sm:pr-1.5 sm:text-[12px] lg:h-[36px] lg:pl-4 lg:text-[13px]"
             >
-              <span>Agendar Call</span>
+              <span>Solicitar Diagnóstico</span>
               <span className="flex h-[24px] w-[24px] items-center justify-center rounded-[1px] bg-[#09090B] text-white transition-transform duration-200 group-hover:translate-x-0.5 lg:h-[26px] lg:w-[26px]">
                 <svg
                   width="12"
@@ -119,9 +126,9 @@ export default function BeloHorizonteNavbar() {
                   />
                 </svg>
               </span>
-            </a>
+            </button>
 
-            {/* Hamburger Button (surge ao rolar para baixo, com o design das páginas principais) */}
+            {/* Hamburger Button */}
             <div
               className={`transition-all duration-300 ${
                 isScrolled || isMenuOpen
@@ -146,7 +153,7 @@ export default function BeloHorizonteNavbar() {
           </div>
         </div>
 
-        {/* Mobile Pill Nav (quando no topo) */}
+        {/* Mobile Pill Nav */}
         <div
           className={`flex md:hidden justify-center px-4 pt-2 transition-all duration-300 ${
             isScrolled
@@ -155,44 +162,37 @@ export default function BeloHorizonteNavbar() {
           }`}
         >
           <nav
-            aria-label="Navegação Principal Belo Horizonte"
+            aria-label="Navegação Mobile"
             className="inline-flex max-w-full items-center gap-0.5 overflow-x-auto rounded-full border border-white/15 bg-white/[0.06] p-1.5 backdrop-blur-xl shadow-[0_8px_32px_rgba(0,0,0,0.3)] ring-1 ring-white/10"
           >
             <Link
-              href="/belo-horizonte"
-              className="rounded-full px-3 py-1 text-[14px] font-medium text-white transition-colors hover:bg-white/10"
-            >
-              Início
-            </Link>
-            <Link
-              href="#metricas"
-              className="rounded-full px-3 py-1 text-[14px] font-medium text-white/80 transition-colors hover:bg-white/10 hover:text-white"
-            >
-              Sobre
-            </Link>
-            <Link
               href="#servicos"
-              className="rounded-full px-3 py-1 text-[14px] font-medium text-white/80 transition-colors hover:bg-white/10 hover:text-white"
+              className="rounded-full px-3 py-1 text-[13.5px] font-medium text-white transition-colors hover:bg-white/10"
             >
-              Serviços
+              Soluções
             </Link>
             <Link
               href="#projetos"
-              className="rounded-full px-3 py-1 text-[14px] font-medium text-white/80 transition-colors hover:bg-white/10 hover:text-white"
+              className="rounded-full px-3 py-1 text-[13.5px] font-medium text-white/80 transition-colors hover:bg-white/10 hover:text-white"
             >
-              Projetos
+              Cases
             </Link>
             <Link
               href="#planos"
-              className="rounded-full px-3 py-1 text-[14px] font-medium text-white/80 transition-colors hover:bg-white/10 hover:text-white"
+              className="rounded-full px-3 py-1 text-[13.5px] font-medium text-white/80 transition-colors hover:bg-white/10 hover:text-white"
             >
-              Planos
+              Modelos
+            </Link>
+            <Link
+              href="/sobre"
+              className="rounded-full px-3 py-1 text-[13.5px] font-medium text-white/80 transition-colors hover:bg-white/10 hover:text-white"
+            >
+              Sobre
             </Link>
           </nav>
         </div>
       </header>
 
-      {/* SideMenu com o modelo e design das páginas principais */}
       <SideMenu
         isOpen={isMenuOpen}
         onClose={() => setIsMenuOpen(false)}

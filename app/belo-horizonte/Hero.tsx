@@ -1,196 +1,87 @@
 'use client'
 
 import Image from 'next/image'
+import Link from 'next/link'
 import BeloHorizonteNavbar from './Navbar'
+import { useDiagnosticModal } from './DiagnosticModalContext'
 
 export default function BeloHorizonteHero() {
+  const { openDiagnostic } = useDiagnosticModal()
+
   return (
-    <div className="relative w-full overflow-hidden bg-black text-white selection:bg-white selection:text-black">
-      {/* Ultra-High-Resolution Dark Architectural & Glass Hero Background */}
-      <div className="pointer-events-none absolute inset-x-0 top-0 z-0 select-none">
-        <div className="relative w-full">
-          <Image
-            src="/belo-horizonte/hero-bg-monolith.webp"
-            alt="Lexon Digital — Engenharia de Software e Crescimento em Belo Horizonte"
-            width={2752}
-            height={1536}
-            priority
-            unoptimized
-            sizes="100vw"
-            className="h-auto w-full object-cover object-top"
-          />
-          <div
-            aria-hidden="true"
-            className="
-              absolute inset-x-0 bottom-0 h-36
-              bg-gradient-to-t from-black via-black/75 to-transparent
-              sm:h-48 lg:h-64
-            "
-          />
-        </div>
+    <div className="relative w-full overflow-hidden bg-black font-[var(--font-sans)] text-white selection:bg-white selection:text-black">
+      {/* Clean Architectural Dark Monolith Background */}
+      <div className="pointer-events-none absolute inset-0 z-0 select-none">
+        <Image
+          src="/belo-horizonte/hero-bg-monolith.webp"
+          alt="Lexon Digital — Sites, IA e Sistemas Sob Medida"
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover object-top opacity-85"
+        />
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 bg-gradient-to-b from-black/35 via-black/25 to-black"
+        />
       </div>
 
       {/* Top Navigation */}
       <BeloHorizonteNavbar />
 
-      {/* Main Hero Container */}
-      <div className="relative z-10 mx-auto w-full max-w-[1440px] px-6 pt-[130px] sm:px-10 sm:pt-[175px] lg:px-14 lg:pt-[230px]">
-        {/* Row 1: Avatars + Micro Social Proof (Left) & Location/Year (Right) */}
-        <div className="flex items-center justify-between gap-4">
-          <div className="flex items-center gap-3">
-            <div className="relative h-[22px] w-[52px] shrink-0 overflow-hidden rounded-full lg:h-[25px] lg:w-[58px]">
-              <Image
-                src="/belo-horizonte/hero-avatars.webp"
-                alt="Clientes e parceiros Lexon Digital"
-                fill
-                quality={95}
-                sizes="(max-width: 1024px) 110px, 120px"
-                className="object-contain"
-              />
-            </div>
-            <p className="text-[10.5px] font-normal leading-[1.3] tracking-[-0.01em] text-white/75 lg:text-[11.5px]">
-              Confiado por líderes ambiciosos
-              <br />
-              construindo o próximo nível.
-            </p>
-          </div>
-
-          <span className="text-[11.5px] font-normal tracking-[-0.01em] text-white/90 lg:text-[13px]">
-            BH - 2026
+      {/* Minimal, Instant-Read Hero (Clay / Ramotion / Altar.io Clarity) */}
+      <div className="relative z-10 mx-auto flex min-h-[76vh] w-full max-w-[1440px] flex-col justify-center px-5 pt-[130px] pb-16 sm:px-10 sm:pt-[165px] sm:pb-20 lg:min-h-[82vh] lg:px-14 lg:pt-[190px] lg:pb-24">
+        <div>
+          <span className="inline-flex items-center gap-2 text-[13px] font-medium tracking-[-0.01em] text-white/70 sm:text-[14px]">
+            <span className="h-1.5 w-1.5 rounded-full bg-white" />
+            Lexon Digital • Engenharia Web, IA &amp; Sistemas
           </span>
-        </div>
 
-        {/* Row 2: Main Headline + Subtitle (Left) & Dual Square Visuals (Right) */}
-        <div className="mt-6 grid grid-cols-1 items-start gap-8 lg:mt-8 lg:grid-cols-12 lg:gap-6">
-          {/* Left Column: Headline & Subtitle */}
-          <div className="lg:col-span-7">
-            <h1 className="text-[34px] font-medium leading-[1.07] tracking-[-0.035em] text-white sm:text-[46px] lg:text-[54px] xl:text-[60px]">
-              Impulsionando Marcas
-              <br />
-              Com Estratégia, Engenharia,
-              <br />e Alta Performance.
-            </h1>
+          <h1 className="mt-5 max-w-[980px] font-[var(--font-display)] text-[38px] font-medium leading-[1.05] tracking-[-0.038em] text-white sm:text-[54px] lg:text-[68px] xl:text-[74px]">
+            Sites que vendem, IA e sistemas sob medida para sua empresa.
+          </h1>
 
-            <p className="mt-6 max-w-[475px] text-[14px] font-normal leading-[1.6] tracking-[-0.01em] text-[#8A8A8E] lg:mt-8 lg:text-[13px]">
-              Do posicionamento digital e criação de sites ao desenvolvimento de
-              software sob medida e SEO em BH, criamos estratégias integradas que transformam
-              atenção em crescimento mensurável.
-            </p>
-          </div>
-
-          {/* Right Column: Dual Showcase Cards (Hand & Cell in High-Res) */}
-          <div className="flex items-start justify-start gap-2.5 lg:col-span-5 lg:justify-end lg:gap-3">
-            <div className="relative aspect-[131/118] w-[155px] shrink-0 overflow-hidden bg-zinc-900 sm:w-[195px] lg:w-[205px] xl:w-[232px]">
-              <Image
-                src="/belo-horizonte/hand.webp"
-                alt="Identidade Tecnológica e Produto Digital — Lexon Digital"
-                fill
-                priority
-                quality={95}
-                sizes="(max-width: 768px) 160px, 235px"
-                className="object-cover"
-              />
-            </div>
-
-            <div className="relative aspect-[132/118] w-[155px] shrink-0 overflow-hidden bg-zinc-900 sm:w-[195px] lg:w-[205px] xl:w-[232px]">
-              <Image
-                src="/belo-horizonte/cell.webp"
-                alt="Desenvolvimento de Aplicações e Sistemas Mobile — Lexon Digital"
-                fill
-                priority
-                quality={95}
-                sizes="(max-width: 768px) 160px, 235px"
-                className="object-cover"
-              />
-            </div>
-          </div>
-        </div>
-
-        {/* Row 3: Trusted By + Monochrome Brand Logos */}
-        <div className="mt-16 pb-6 sm:mt-20 lg:mt-[90px] lg:pb-8">
-          <p className="mb-6 text-center text-[11px] font-normal tracking-[-0.01em] text-white/75 lg:mb-7 lg:text-[12px]">
-            Trusted by
+          <p className="mt-6 max-w-[580px] text-[16px] font-normal leading-[1.62] tracking-[-0.01em] text-white/75 sm:text-[18px]">
+            Posicionamos sua marca no Google, automatizamos seu WhatsApp e construímos o software da
+            sua operação — com clareza comercial do primeiro dia à entrega.
           </p>
 
-          <div className="flex flex-wrap items-center justify-between gap-x-8 gap-y-6 text-[#707075] lg:flex-nowrap">
-            {/* 1. USA Construtora */}
-            <div className="flex cursor-pointer select-none items-center opacity-45 transition-opacity duration-200 hover:opacity-100">
-              <Image
-                src="/belo-horizonte/logos/logo-usa-construtora.png"
-                alt="USA Construtora"
-                width={220}
-                height={50}
-                className="h-[20px] w-auto object-contain sm:h-[23px] lg:h-[25px]"
-              />
-            </div>
+          {/* Single Focused Primary CTA + Clean Case Link */}
+          <div className="mt-9 flex flex-wrap items-center gap-4 sm:mt-10">
+            <button
+              type="button"
+              onClick={() =>
+                openDiagnostic({
+                  pillar: 'geral',
+                  subject: 'Diagnóstico na Hero',
+                })
+              }
+              className="group inline-flex h-[48px] cursor-pointer items-center gap-3.5 rounded-[2px] bg-white pl-5 pr-1.5 text-[14.5px] font-medium tracking-[-0.01em] text-[#09090B] shadow-[0_0_45px_rgba(255,255,255,0.14)] transition-all hover:bg-zinc-100"
+            >
+              <span>Iniciar Diagnóstico Rápido</span>
+              <span className="flex h-[36px] w-[36px] items-center justify-center rounded-[1px] bg-[#09090B] text-white transition-transform duration-200 group-hover:translate-x-0.5">
+                <svg width="13" height="13" viewBox="0 0 16 16" fill="none">
+                  <path
+                    d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12"
+                    stroke="currentColor"
+                    strokeWidth="1.6"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                </svg>
+              </span>
+            </button>
 
-            {/* 2. Localiza Multas */}
-            <div className="flex cursor-pointer select-none items-center opacity-45 transition-opacity duration-200 hover:opacity-100">
-              <Image
-                src="/belo-horizonte/logos/logo-localiza.png"
-                alt="Localiza Multas"
-                width={160}
-                height={56}
-                className="h-[21px] w-auto object-contain sm:h-[24px] lg:h-[26px]"
-              />
-            </div>
-
-            {/* 3. Dra. Aline Gonçalves */}
-            <div className="flex cursor-pointer select-none items-center opacity-45 transition-opacity duration-200 hover:opacity-100">
-              <Image
-                src="/belo-horizonte/logos/logo-dra-aline.png"
-                alt="Dra. Aline Gonçalves"
-                width={200}
-                height={55}
-                className="h-[21px] w-auto object-contain sm:h-[24px] lg:h-[26px]"
-              />
-            </div>
-
-            {/* 4. Flinkia */}
-            <div className="flex cursor-pointer select-none items-center opacity-45 transition-opacity duration-200 hover:opacity-100">
-              <Image
-                src="/belo-horizonte/logos/logo-flinkia.png"
-                alt="Flinkia"
-                width={195}
-                height={50}
-                className="h-[20px] w-auto object-contain sm:h-[23px] lg:h-[25px]"
-              />
-            </div>
-
-            {/* 5. Viabike Shop */}
-            <div className="flex cursor-pointer select-none items-center opacity-45 transition-opacity duration-200 hover:opacity-100">
-              <Image
-                src="/belo-horizonte/logos/logo-viabike.png"
-                alt="Viabike Shop Diamantina"
-                width={210}
-                height={48}
-                className="h-[18px] w-auto object-contain sm:h-[21px] lg:h-[23px]"
-              />
-            </div>
-
-            {/* 6. Vitrine Masculina */}
-            <div className="flex cursor-pointer select-none items-center opacity-45 transition-opacity duration-200 hover:opacity-100">
-              <Image
-                src="/belo-horizonte/logos/logo-vitrine-masculina.png"
-                alt="Vitrine Masculina"
-                width={190}
-                height={55}
-                className="h-[20px] w-auto object-contain sm:h-[23px] lg:h-[25px]"
-              />
-            </div>
+            <Link
+              href="#projetos"
+              className="inline-flex h-[48px] items-center gap-2 px-3 text-[14.5px] font-medium text-white/80 transition-colors hover:text-white"
+            >
+              <span>Ver entregas reais</span>
+              <span aria-hidden="true">↓</span>
+            </Link>
           </div>
         </div>
       </div>
-
-      {/* Bottom Smooth Fog Gradient (Dark -> White Transition) */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none h-[125px] w-full sm:h-[155px] lg:h-[185px]"
-        style={{
-          background:
-            'linear-gradient(180deg, #000000 0%, #060606 20%, #222222 46%, #787878 70%, #d4d4d6 88%, #f8f9fa 100%)',
-        }}
-      />
     </div>
   )
 }

@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Branding, Marketing & Imagem',
+  title: 'Branding, Identidade Visual e Marketing',
   description:
     'Criação de logotipos, identidades visuais de alto padrão, direção de arte, vídeos comerciais e comunicação visual completa (fachadas, papelaria, uniformes).',
   keywords: [

@@ -100,9 +100,9 @@ const PROJECTS: ShowcaseProject[] = [
     title: 'Dashboard Comercial & DRE',
     subtitle: 'Analytics & Gestão Financeira',
     description:
-      'Painéis executivos para acompanhamento de metas, margem líquida, fluxo de caixa e indicadores financeiros.',
+      'Painéis executivos sob medida para acompanhamento de metas, margem líquida, fluxo de caixa e indicadores da operação.',
     image: '/projects/dre.webp',
-    href: '/products',
+    href: '/servicos/desenvolvimento',
   },
 ]
 
@@ -254,14 +254,14 @@ export default function ProjectsShowcaseSection() {
       <div className="relative z-10 mx-auto w-full max-w-[1440px] px-6 sm:px-10 lg:px-14">
         <div className="grid grid-cols-1 items-start gap-6 lg:grid-cols-12">
           <div className="lg:col-span-7">
-            <span className="inline-flex items-center gap-1.5 text-[11px] font-normal tracking-[-0.01em] text-white/60 lg:text-[12px]">
-              <span className="h-1 w-1 rounded-full bg-white/60" />
+            <span className="inline-flex items-center gap-2 text-[13px] font-medium tracking-[-0.01em] text-white/70">
+              <span className="h-1.5 w-1.5 rounded-full bg-white/70" />
               Projetos Realizados
             </span>
           </div>
 
           <div className="lg:col-span-5">
-            <h2 className="text-[22px] font-medium leading-[1.16] tracking-[-0.03em] text-white sm:text-[28px] lg:text-[34px]">
+            <h2 className="font-[var(--font-display)] text-[25px] font-medium leading-[1.15] tracking-[-0.03em] text-white sm:text-[32px] lg:text-[38px]">
               Projetos que Já Construímos
               <br />
               Resultados Reais em Produção.
@@ -272,11 +272,11 @@ export default function ProjectsShowcaseSection() {
         {/* Counter & Lateral Scroll Controls */}
         <div className="mt-8 flex flex-wrap items-center justify-between gap-4 border-t border-white/10 pt-5 lg:mt-10">
           <div className="flex items-center gap-4">
-            <div className="text-[11px] font-medium tracking-[-0.01em] lg:text-[12px]">
+            <div className="text-[13px] font-medium tracking-[-0.01em] lg:text-[13.5px]">
               <span className="text-white">{formattedCurrent}</span>
-              <span className="text-white/40"> / {formattedTotal}</span>
+              <span className="text-white/45"> / {formattedTotal}</span>
             </div>
-            <span className="hidden text-[11px] text-white/40 sm:inline">
+            <span className="hidden text-[13px] text-white/50 sm:inline">
               Role lateralmente ou avance os próximos projetos
             </span>
           </div>
@@ -372,6 +372,7 @@ export default function ProjectsShowcaseSection() {
               key={project.id}
               href={project.href}
               data-project-card
+              data-cursor-label="VER PROJETO ↗"
               draggable={false}
               className="group block w-[290px] shrink-0 snap-start sm:w-[360px] lg:w-[420px]"
             >
@@ -394,10 +395,10 @@ export default function ProjectsShowcaseSection() {
 
                 {/* Top Number + Category Badge */}
                 <div className="absolute left-3 top-3 flex items-center gap-2">
-                  <span className="rounded-[2px] bg-black/75 px-2 py-0.5 text-[10px] font-medium tracking-wider text-white/90 backdrop-blur-sm ring-1 ring-white/15">
+                  <span className="rounded-[2px] bg-black/80 px-2.5 py-1 text-[11.5px] font-medium tracking-wider text-white/95 backdrop-blur-sm ring-1 ring-white/15">
                     {project.num}
                   </span>
-                  <span className="rounded-[2px] bg-black/65 px-2 py-0.5 text-[10px] font-normal tracking-[-0.01em] text-white/80 backdrop-blur-sm ring-1 ring-white/10">
+                  <span className="rounded-[2px] bg-black/75 px-2.5 py-1 text-[11.5px] font-medium tracking-[-0.01em] text-white/90 backdrop-blur-sm ring-1 ring-white/10">
                     {project.category}
                   </span>
                 </div>
@@ -420,16 +421,16 @@ export default function ProjectsShowcaseSection() {
               </div>
 
               {/* Project Meta */}
-              <div className="mt-3.5 pr-2">
+              <div className="mt-4 pr-2">
                 <div className="flex items-baseline justify-between gap-2">
-                  <h3 className="text-[14px] font-medium tracking-[-0.015em] text-white transition-colors group-hover:text-white/90 lg:text-[15px]">
+                  <h3 className="font-[var(--font-display)] text-[16px] font-medium tracking-[-0.015em] text-white transition-colors group-hover:text-white/90 lg:text-[17.5px]">
                     {project.title}
                   </h3>
-                  <span className="shrink-0 text-[10.5px] text-white/45">
+                  <span className="shrink-0 text-[12.5px] text-white/60">
                     {project.subtitle}
                   </span>
                 </div>
-                <p className="mt-1.5 line-clamp-2 text-[11.5px] font-normal leading-[1.5] text-white/50">
+                <p className="mt-2 line-clamp-2 text-[14px] font-normal leading-[1.6] text-white/65">
                   {project.description}
                 </p>
               </div>

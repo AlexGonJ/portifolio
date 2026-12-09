@@ -4,10 +4,10 @@ export const SITE_URL =
 export const SEO_CONFIG = {
   name: 'Lexon Digital',
   corporateName: 'Lexon Digital — Engenharia de Software, Implantação de Sistemas & Criação de Sites',
-  title: 'Lexon Digital — Engenharia de Software, Criação de Sites & Implantação de Sistemas em MG',
+  title: 'Lexon Digital • Sites, IA e Sistemas Sob Medida em BH e MG',
   titleTemplate: '%s • Lexon Digital',
   description:
-    'Empresa de engenharia de software especializada em desenvolvimento de sistemas sob medida, implantação de sistemas (ERP, CRM, APIs) e criação de sites de alta conversão em Belo Horizonte, Diamantina e Minas Gerais.',
+    'Criamos sites de alta conversão, automação com IA no WhatsApp e sistemas sob medida (ERP, CRM e Fiscal) para empresas em Belo Horizonte, Diamantina e MG.',
   url: SITE_URL,
   locale: 'pt_BR',
   ogImage: '/og-image.png',
